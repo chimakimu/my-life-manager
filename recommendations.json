@@ -1,15 +1,260 @@
 {
-  "updatedAt": "2026-12-16T09:40+00:00",
+  "updatedAt": "2026-12-16T11:48+00:00",
   "timezone": "Asia/Tokyo",
   "sourceNote": "RSSの見出し・配信元・掲載日・リンクのみを表示。記事本文は転載していません。",
-  "items": [],
-  "fetchWarnings": [
-    "NHKニュース: URLError",
-    "NHK政治: URLError",
-    "日本の重要ニュース: URLError",
-    "災害・防災: URLError",
-    "3歳の育児: URLError",
-    "0〜1歳の育児: URLError",
-    "育児の時短アイデア: URLError"
-  ]
-}\n
+  "items": [
+    {
+      "category": "news",
+      "title": "自維 中小企業の租税特別措置 縮小し継続も「廃止含め検討」",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-16T10:15+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92671",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "G20サミット閉幕 高市首相 帰国の途に",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-16T07:51+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92261",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "自民 税制改正詰めの議論 法人事業税の地方再分配で意見交わす",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-16T07:33+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92481",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "自動車重量税 EVに4200円～9400円の特例加算案了承 自民税調",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-16T05:12+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92382",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "高市首相“防衛省 報告含め反省 改善すべき”陸自隊員死亡事件",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-16T03:34+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92228",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "企業・団体献金規制強化法案審議入り 公明・立民が参院に提出",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-16T03:16+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92315",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "高市首相 トランプ大統領と会談“近く国家安保戦略発表”",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-16T02:14+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92201",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "高市首相動静12月15日",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-16T01:39+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92223",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "高市首相 日米首脳会談で“国家安保戦略近く発表”伝える",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-16T01:00+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92208",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "高市首相 G20で“世界のエネルギー強じん化に貢献”考え示す",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-15T20:24+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92179",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "与党 定数削減法案の会期内成立を 野党 関文科相ら追及",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-15T20:16+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92174",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "中小企業向け租税特別措置 要件厳格化し継続 自民税制調査会",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-15T12:52+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261215de92144",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "disaster",
+      "title": "第三次世界大戦？AI攻撃で社会麻痺？11/2に政府が全国民に最低3日分の備蓄を緊急要請 - ビジネス+IT",
+      "publisher": "ビジネス+IT",
+      "publisherUrl": "https://www.sbbit.jp",
+      "publishedAt": "2026-10-28T07:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJcWZHY1NsdVBlaGJVTnFrd3hCeEwydWxIMzFEMkl4bUwxUlNxcmhKMVFfY25lRzI4SVZ5aHVTaHB4blB3REFOZXdoWVA4SGtfaFdV?oc=5",
+      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
+    },
+    {
+      "category": "disaster",
+      "title": "大地震の前触れ？ 北海道・三陸沖後発地震注意情報とは - 読売新聞",
+      "publisher": "読売新聞",
+      "publisherUrl": "https://www.yomiuri.co.jp",
+      "publishedAt": "2026-10-26T07:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IVHdlT0s4ajBzSFlyY2VvSGlKMmVJQjFGTHMxczJEVTdaaTJ3S0luUVgzMjBnc21kYWdNZ0pvYVhQVE1qcVdtR1pSb2hjMHNwc1Etc3hkVUVRV09jZVNwMWdB?oc=5",
+      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
+    },
+    {
+      "category": "parenting",
+      "title": "あなたの工夫が、誰かの役に立つ。「家事」についてあなたのアイデア・工夫を大募集！|10月 - 都庁総合ホームページ",
+      "publisher": "都庁総合ホームページ",
+      "publisherUrl": "https://www.metro.tokyo.lg.jp",
+      "publishedAt": "2026-10-05T07:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4SnJCUVZqMnBrVlI3NkdIWHZka0hCa3V0R0pZekVHbjI1Y0ZVVG5HRjUwNFlZa3o5aG5uUXlzQmJzNFhKRzhNVmxCWWVTaE1yelBCbnphOUR1c2Q1ejFUNkZJdEVicGpfSWd5Q0JUYlRBOWsx?oc=5",
+      "reason": "毎日の育児や家事を少し楽にする工夫の候補。"
+    },
+    {
+      "category": "disaster",
+      "title": "防災を『自分ごと』に。今考えたい防災と備え | SONAERU記事 | 環境経営の取り組み - パソナグループ",
+      "publisher": "パソナグループ",
+      "publisherUrl": "https://www.pasonagroup.co.jp",
+      "publishedAt": "2026-08-28T09:42+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZDgyWlIxbzNrQk9Yc1dWZkFCQmhjVlc4Rk0wc0pPX2dISXFSTWRFVFBMWDZwU214WUZNUWpZTVBjSnhsRTFOQVBvSGszX1c0MXFXVUZVRXFKNUtMbm4ydlhzcGNUelhEM0g4ci1pQ0Q5dEV3VVNTRWhWQjhoZ0lBM1EycmQ0Nk8w?oc=5",
+      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
+    },
+    {
+      "category": "disaster",
+      "title": "熊本地震に千葉豪雨…相次ぐ災害、対策の司令塔「防災庁」にできることは？ 縦割り行政は変えられる？ - 東京新聞",
+      "publisher": "東京新聞",
+      "publisherUrl": "https://www.tokyo-np.co.jp",
+      "publishedAt": "2026-08-15T07:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11UUp0dEoyeldVaUtOX2JCcDVsLWJRdlZtbGd3UTN0TzVUODUwSWE3clA1WWtoSmdzZWc5TkUxQWZYVUR5dGlySHo3ODdqTFpYMEhB?oc=5",
+      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
+    },
+    {
+      "category": "disaster",
+      "title": "『ゴゴスマ』「女性は肌を露出し過ぎない」が生む偏見。避難所での“性被害”対策に批判。TV局の回答は？／熊本地震 - ハフポスト",
+      "publisher": "ハフポスト",
+      "publisherUrl": "https://www.huffingtonpost.jp",
+      "publishedAt": "2026-08-10T07:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAxbTN3T0FpaUNVN1dCeEhxRUxkc3g0QkdrbVFFVXNzbDdxOXN5M29PVExxeVVpMlhkOUJGbkhpV3lhZFdodjRrQnJlWm1oRU93bVJIbnBKR3ZicU9WdV9RdHRvcUpQU2tMY09VUjJoMm5rRWtFbXRoQQ?oc=5",
+      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
+    },
+    {
+      "category": "disaster",
+      "title": "【熊本地震】「3度の食事はどれも500ミリリットルの水とパン一つ」 プライバシーない雑魚寝、断水でトイレに一苦労…識者「前回の地震から10年。避難所は改革されていない」 - 南日本新聞",
+      "publisher": "南日本新聞",
+      "publisherUrl": "https://373news.com",
+      "publishedAt": "2026-08-01T07:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBjZmVYV1ZHOFdNSDFiWmdvU0c3Rm1EZkE3OUR5NXJKVzB4Qm50WUdVbVZnc0lfUGNTWFg4ZEtwVXkwcUEzQ1RHMUZfZUdKTnlxN2I0WHoxVQ?oc=5",
+      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
+    },
+    {
+      "category": "disaster",
+      "title": "令和8年熊本地震》現場取材で発覚！避難所で生じる“リアルと格差”「プライバシーが保てない」猛追する新たな脅威も（2ページ目 - 週刊女性PRIME",
+      "publisher": "週刊女性PRIME",
+      "publisherUrl": "https://www.jprime.jp",
+      "publishedAt": "2026-07-31T07:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xMlprVVpoTFdFV3RWR2xQMmRQUGRFSjVoRERRcGJwbU1BNTVUaEIzMml5dDhFZWcycjQtRkVEcDFLZWVaSGVMblJoZ2VjTnZrdHB3aDQ0Rmw?oc=5",
+      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
+    },
+    {
+      "category": "disaster",
+      "title": "| EMMARY（エマリー） by TeamCinderella - emmary.jp",
+      "publisher": "emmary.jp",
+      "publisherUrl": "https://emmary.jp",
+      "publishedAt": "2026-07-28T07:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pZUNMM2JYa3RVOUg4NVhWNUdFSmY4N0FzMEl6clZuNXhkOS1JM0g0amtRRFY3bXFNTUZhRG1BaU1hZGlLdXBMdW5OTVdOd1dMd2c?oc=5",
+      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
+    },
+    {
+      "category": "parenting",
+      "title": "「アレ」をやめたら、家事がラクになりました！ - たまひよ",
+      "publisher": "たまひよ",
+      "publisherUrl": "https://st.benesse.ne.jp",
+      "publishedAt": "2026-06-03T07:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wWWVqWXZsLTZJQURVWldnaXEzQVM5NHc5ZXhiMkxLcUxkQm9hQVc3eURLSEZJOEI0a05nRjlmbFFqOWRZU0VPaGRWMk1nQW8tSUNTNVFiMjdWQ1MxM1E?oc=5",
+      "reason": "毎日の育児や家事を少し楽にする工夫の候補。"
+    },
+    {
+      "category": "parenting",
+      "title": "「会社バッグに子どものおもちゃが（いつの間に!?）」「寝落ちしてしまった翌朝の私の家事力すごい！」などなど。分刻みで仕事・育児・家事をこなす、働くママ・パパあるある - たまひよ",
+      "publisher": "たまひよ",
+      "publisherUrl": "https://st.benesse.ne.jp",
+      "publishedAt": "2026-04-20T07:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zRzhSdmRzbW9qTWc2dXZWUWp5MVRaaHh1eXh6UUZNampqSjJCTDgzaTk0bV8zTEU0cnZ2NGxOZ3lRZ0l4UlREeW1PWFJfbUZRLXdIWXZDeWpaWFF4OFE?oc=5",
+      "reason": "毎日の育児や家事を少し楽にする工夫の候補。"
+    },
+    {
+      "category": "parenting",
+      "title": "動画を見すぎる、食器やごはんを投げる……子どもの困った行動に使えるアイデア2選 ｜ワクワク子育て大全 #4 - マイナビ子育て",
+      "publisher": "マイナビ子育て",
+      "publisherUrl": "https://kosodate.mynavi.jp",
+      "publishedAt": "2024-10-23T07:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GYnZzMUQ5VnU5cV9oZU1Bb0ZOWHpldTRHd1ptUkR1Q3poV3Rnb2QxOXRLRk5WSzkxdjM5WGlIOGxteHNRak1nZFZPc2F3dHVLaDdV?oc=5",
+      "reason": "毎日の育児や家事を少し楽にする工夫の候補。"
+    },
+    {
+      "category": "parenting",
+      "title": "【３人目妊娠中の近藤千尋】家事・育児は夫のひーぼぉ君と二人三脚で！１人目の出産直後は相手の態度に不満を爆発させたことも… - たまひよ",
+      "publisher": "たまひよ",
+      "publisherUrl": "https://st.benesse.ne.jp",
+      "publishedAt": "2024-06-26T07:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45UFJzMlhnTzQ2QVZDbGdmMzlUSW96MEtpaE5FS3kzX1NZSE80R053MklUbm44cDl1Wk4tYWlvQVhwZzlxUi1vVUotZFhlbVZraHZYaVdhRXA5eVNoSnpPZg?oc=5",
+      "reason": "毎日の育児や家事を少し楽にする工夫の候補。"
+    },
+    {
+      "category": "parenting",
+      "title": "時短から『時産』へ、共働き世帯のゆとりをうむための企業共創プロジェクト「ゆとりうむプロジェクト」が2023年度グッドデザイン賞を受賞 - PR TIMES",
+      "publisher": "PR TIMES",
+      "publisherUrl": "https://prtimes.jp",
+      "publishedAt": "2023-10-05T07:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HejBMdVhiSW5LUVZnUXNEMnZ1aXkzTkxjTVJ1VEs0S0RlWVJWcW5lNG1zeVBZTFRHSFNmdXN6R1k1R2JHU0V0bFkzYWpvcGNLRFpJLXRZX1htRlYybFRIZ2h0QmJkTGxhTEE?oc=5",
+      "reason": "毎日の育児や家事を少し楽にする工夫の候補。"
+    },
+    {
+      "category": "parenting",
+      "title": "朝のバタバタを解決するヒントが満載！ 「カロリーメイト リキッド」主催・朝の時短アイデアが学べるイベントに親子で参加してみた - マイナビ子育て",
+      "publisher": "マイナビ子育て",
+      "publisherUrl": "https://kosodate.mynavi.jp",
+      "publishedAt": "2023-06-15T07:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qaEpYX3JCNENyTTFJMkh4OHRNaHJjUEJRYmtVRi1kMXo2dmQ1bjVqRXE4ZG5Ta0pTWkt4QU1tQlV5X3E3VVVuNU1CVl9SSEtMbGxF?oc=5",
+      "reason": "毎日の育児や家事を少し楽にする工夫の候補。"
+    },
+    {
+      "category": "parenting",
+      "title": "育児中の時短のため「1分メイク」にチャレンジしてみたら…… さまざまなアイテムを駆使して時間に挑む女性に元気をもらえる（1/2） | ねとらぼ - ねとらぼ",
+      "publisher": "ねとらぼ",
+      "publisherUrl": "https://nlab.itmedia.co.jp",
+      "publishedAt": "2023-02-28T08:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wSkl0eWdkcEJKV2U0dm5sOVFyWUUtdzRMeUhKa1hWZk1OV1RCbWFYM2xRNHNnRGFPY1ZVQjFYeGtPOFpQc3JLcHp6TUlVeHg3Y3NiM3RFTjNIMDBxaUHSAWNBVV95cUxQSmJxQ2ZkMDhXcmtIV3dmTnhFLXhqMF8tSGJCcHhtZ3dUVDhOZ1VPR1lpd2I3aDBVZVdBdFE4VEhYb3lJcDRLeS1YY1BiQXNuSDdQandBb0E0RmJ2ZkxLYVlnQ1U?oc=5",
+      "reason": "毎日の育児や家事を少し楽にする工夫の候補。"
+    }
+  ],
+  "fetchWarnings": []
+}
