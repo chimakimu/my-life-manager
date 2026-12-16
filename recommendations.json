@@ -1,0 +1,15 @@
+{
+  "updatedAt": "2026-12-16T09:40+00:00",
+  "timezone": "Asia/Tokyo",
+  "sourceNote": "RSSの見出し・配信元・掲載日・リンクのみを表示。記事本文は転載していません。",
+  "items": [],
+  "fetchWarnings": [
+    "NHKニュース: URLError",
+    "NHK政治: URLError",
+    "日本の重要ニュース: URLError",
+    "災害・防災: URLError",
+    "3歳の育児: URLError",
+    "0〜1歳の育児: URLError",
+    "育児の時短アイデア: URLError"
+  ]
+}\n
