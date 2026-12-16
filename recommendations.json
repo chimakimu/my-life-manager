@@ -1,8 +1,17 @@
 {
-  "updatedAt": "2026-12-16T11:48+00:00",
+  "updatedAt": "2026-12-16T13:14+00:00",
   "timezone": "Asia/Tokyo",
   "sourceNote": "RSSの見出し・配信元・掲載日・リンクのみを表示。記事本文は転載していません。",
   "items": [
+    {
+      "category": "news",
+      "title": "文科省 科研費 過去最高の約3900億円計上で調整 来年度予算案",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-16T11:51+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92713",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
     {
       "category": "news",
       "title": "自維 中小企業の租税特別措置 縮小し継続も「廃止含め検討」",
@@ -103,15 +112,6 @@
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
-      "category": "news",
-      "title": "中小企業向け租税特別措置 要件厳格化し継続 自民税制調査会",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-15T12:52+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261215de92144",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
       "category": "disaster",
       "title": "第三次世界大戦？AI攻撃で社会麻痺？11/2に政府が全国民に最低3日分の備蓄を緊急要請 - ビジネス+IT",
       "publisher": "ビジネス+IT",
@@ -130,13 +130,13 @@
       "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     },
     {
-      "category": "parenting",
-      "title": "あなたの工夫が、誰かの役に立つ。「家事」についてあなたのアイデア・工夫を大募集！|10月 - 都庁総合ホームページ",
-      "publisher": "都庁総合ホームページ",
-      "publisherUrl": "https://www.metro.tokyo.lg.jp",
-      "publishedAt": "2026-10-05T07:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4SnJCUVZqMnBrVlI3NkdIWHZka0hCa3V0R0pZekVHbjI1Y0ZVVG5HRjUwNFlZa3o5aG5uUXlzQmJzNFhKRzhNVmxCWWVTaE1yelBCbnphOUR1c2Q1ejFUNkZJdEVicGpfSWd5Q0JUYlRBOWsx?oc=5",
-      "reason": "毎日の育児や家事を少し楽にする工夫の候補。"
+      "category": "disaster",
+      "title": "イノベーションで防災をリードする、日本の取り組み - World Economic Forum",
+      "publisher": "World Economic Forum",
+      "publisherUrl": "https://jp.weforum.org",
+      "publishedAt": "2026-10-22T02:36+00:00",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONVpQdGpkcEZ6VFQwOVRVTnVqTGkzV1RseFVhYnZXMmlDLVh1Nnd4alVocEZSNFIwTFZ2aFFlbUFwQmRQR3lEUFRnNXd0cnAzN0hqa3JXYVpyRkc3VDBzc2hJNF80WWRYLWZkczl3ei14NDJ3RjVKX0tSWFJkb2VJNFRndnVLY1FqM0pqdk1yTlNfa25JTVRpRzF5dnJOQWpD?oc=5",
+      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     },
     {
       "category": "disaster",
@@ -182,78 +182,6 @@
       "publishedAt": "2026-07-31T07:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xMlprVVpoTFdFV3RWR2xQMmRQUGRFSjVoRERRcGJwbU1BNTVUaEIzMml5dDhFZWcycjQtRkVEcDFLZWVaSGVMblJoZ2VjTnZrdHB3aDQ0Rmw?oc=5",
       "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
-    },
-    {
-      "category": "disaster",
-      "title": "| EMMARY（エマリー） by TeamCinderella - emmary.jp",
-      "publisher": "emmary.jp",
-      "publisherUrl": "https://emmary.jp",
-      "publishedAt": "2026-07-28T07:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pZUNMM2JYa3RVOUg4NVhWNUdFSmY4N0FzMEl6clZuNXhkOS1JM0g0amtRRFY3bXFNTUZhRG1BaU1hZGlLdXBMdW5OTVdOd1dMd2c?oc=5",
-      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
-    },
-    {
-      "category": "parenting",
-      "title": "「アレ」をやめたら、家事がラクになりました！ - たまひよ",
-      "publisher": "たまひよ",
-      "publisherUrl": "https://st.benesse.ne.jp",
-      "publishedAt": "2026-06-03T07:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wWWVqWXZsLTZJQURVWldnaXEzQVM5NHc5ZXhiMkxLcUxkQm9hQVc3eURLSEZJOEI0a05nRjlmbFFqOWRZU0VPaGRWMk1nQW8tSUNTNVFiMjdWQ1MxM1E?oc=5",
-      "reason": "毎日の育児や家事を少し楽にする工夫の候補。"
-    },
-    {
-      "category": "parenting",
-      "title": "「会社バッグに子どものおもちゃが（いつの間に!?）」「寝落ちしてしまった翌朝の私の家事力すごい！」などなど。分刻みで仕事・育児・家事をこなす、働くママ・パパあるある - たまひよ",
-      "publisher": "たまひよ",
-      "publisherUrl": "https://st.benesse.ne.jp",
-      "publishedAt": "2026-04-20T07:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zRzhSdmRzbW9qTWc2dXZWUWp5MVRaaHh1eXh6UUZNampqSjJCTDgzaTk0bV8zTEU0cnZ2NGxOZ3lRZ0l4UlREeW1PWFJfbUZRLXdIWXZDeWpaWFF4OFE?oc=5",
-      "reason": "毎日の育児や家事を少し楽にする工夫の候補。"
-    },
-    {
-      "category": "parenting",
-      "title": "動画を見すぎる、食器やごはんを投げる……子どもの困った行動に使えるアイデア2選 ｜ワクワク子育て大全 #4 - マイナビ子育て",
-      "publisher": "マイナビ子育て",
-      "publisherUrl": "https://kosodate.mynavi.jp",
-      "publishedAt": "2024-10-23T07:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GYnZzMUQ5VnU5cV9oZU1Bb0ZOWHpldTRHd1ptUkR1Q3poV3Rnb2QxOXRLRk5WSzkxdjM5WGlIOGxteHNRak1nZFZPc2F3dHVLaDdV?oc=5",
-      "reason": "毎日の育児や家事を少し楽にする工夫の候補。"
-    },
-    {
-      "category": "parenting",
-      "title": "【３人目妊娠中の近藤千尋】家事・育児は夫のひーぼぉ君と二人三脚で！１人目の出産直後は相手の態度に不満を爆発させたことも… - たまひよ",
-      "publisher": "たまひよ",
-      "publisherUrl": "https://st.benesse.ne.jp",
-      "publishedAt": "2024-06-26T07:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45UFJzMlhnTzQ2QVZDbGdmMzlUSW96MEtpaE5FS3kzX1NZSE80R053MklUbm44cDl1Wk4tYWlvQVhwZzlxUi1vVUotZFhlbVZraHZYaVdhRXA5eVNoSnpPZg?oc=5",
-      "reason": "毎日の育児や家事を少し楽にする工夫の候補。"
-    },
-    {
-      "category": "parenting",
-      "title": "時短から『時産』へ、共働き世帯のゆとりをうむための企業共創プロジェクト「ゆとりうむプロジェクト」が2023年度グッドデザイン賞を受賞 - PR TIMES",
-      "publisher": "PR TIMES",
-      "publisherUrl": "https://prtimes.jp",
-      "publishedAt": "2023-10-05T07:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HejBMdVhiSW5LUVZnUXNEMnZ1aXkzTkxjTVJ1VEs0S0RlWVJWcW5lNG1zeVBZTFRHSFNmdXN6R1k1R2JHU0V0bFkzYWpvcGNLRFpJLXRZX1htRlYybFRIZ2h0QmJkTGxhTEE?oc=5",
-      "reason": "毎日の育児や家事を少し楽にする工夫の候補。"
-    },
-    {
-      "category": "parenting",
-      "title": "朝のバタバタを解決するヒントが満載！ 「カロリーメイト リキッド」主催・朝の時短アイデアが学べるイベントに親子で参加してみた - マイナビ子育て",
-      "publisher": "マイナビ子育て",
-      "publisherUrl": "https://kosodate.mynavi.jp",
-      "publishedAt": "2023-06-15T07:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qaEpYX3JCNENyTTFJMkh4OHRNaHJjUEJRYmtVRi1kMXo2dmQ1bjVqRXE4ZG5Ta0pTWkt4QU1tQlV5X3E3VVVuNU1CVl9SSEtMbGxF?oc=5",
-      "reason": "毎日の育児や家事を少し楽にする工夫の候補。"
-    },
-    {
-      "category": "parenting",
-      "title": "育児中の時短のため「1分メイク」にチャレンジしてみたら…… さまざまなアイテムを駆使して時間に挑む女性に元気をもらえる（1/2） | ねとらぼ - ねとらぼ",
-      "publisher": "ねとらぼ",
-      "publisherUrl": "https://nlab.itmedia.co.jp",
-      "publishedAt": "2023-02-28T08:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wSkl0eWdkcEJKV2U0dm5sOVFyWUUtdzRMeUhKa1hWZk1OV1RCbWFYM2xRNHNnRGFPY1ZVQjFYeGtPOFpQc3JLcHp6TUlVeHg3Y3NiM3RFTjNIMDBxaUHSAWNBVV95cUxQSmJxQ2ZkMDhXcmtIV3dmTnhFLXhqMF8tSGJCcHhtZ3dUVDhOZ1VPR1lpd2I3aDBVZVdBdFE4VEhYb3lJcDRLeS1YY1BiQXNuSDdQandBb0E0RmJ2ZkxLYVlnQ1U?oc=5",
-      "reason": "毎日の育児や家事を少し楽にする工夫の候補。"
     }
   ],
   "fetchWarnings": []
