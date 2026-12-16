@@ -12,7 +12,7 @@
 <title>My Life Manager</title>
 <style>
 :root{--blue:#e9f3fa;--blue2:#d9eaf4;--blueink:#527a96;--pink:#fff4f7;--pink2:#f3dfe8;--pinkink:#a8758c;--lav:#f6f1fa;--lavink:#86719d;--ink:#5d6670;--muted:#929ba3;--white:#fff;--line:#f0e5ea;--shadow:0 5px 18px #b9cbd522}
-*{box-sizing:border-box}body{margin:0;background:#fbfafb;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;padding-bottom:calc(82px + env(safe-area-inset-bottom))}
+*{box-sizing:border-box}body{margin:0;background:#fbfafb;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;padding-bottom:calc(100px + env(safe-area-inset-bottom))}
 button,input,textarea,select{font:inherit}button{cursor:pointer;border:0}
 .app{max-width:760px;margin:auto;min-height:100vh;background:#fff}
 header{background:var(--blue);padding:22px 20px 18px;border-radius:0 0 0 0;border:1px solid #dceaf2}
@@ -28,10 +28,6 @@ header{background:var(--blue);padding:22px 20px 18px;border-radius:0 0 0 0;borde
 
 main{padding:0 0 28px}
 .section-title{font-size:19px;color:var(--pinkink);margin:4px 2px 13px;font-weight:750}
-.home-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:14px 16px 16px;border-bottom:1px solid var(--line);background:#fff}
-.home-nav button{background:var(--pink);border:1px solid #f0dfe7;border-radius:17px;min-height:90px;padding:10px 5px;color:var(--pinkink);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;font-size:12px;font-weight:650}
-.home-nav button:nth-child(3n+1){background:var(--blue);border-color:#d5e7f0;color:var(--blueink)}
-.home-nav svg{width:28px;height:28px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .home-dashboard{padding:19px 17px}
 .home-dashboard h2{font-size:19px;margin:0 0 15px;color:var(--pinkink)}
 .daily-card{background:#fff4f7;border-radius:22px;padding:17px 16px;margin:0 0 14px}
@@ -50,10 +46,10 @@ label.check{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom
 input[type=text],input[type=number],input[type=date],textarea,select{width:100%;border:1px solid #eadfe5;border-radius:12px;padding:11px 12px;background:#fff;color:var(--ink);outline:none;font-size:14px}textarea{min-height:75px;resize:vertical}
 .btn{background:#d998b4;color:#fff;border-radius:13px;padding:11px 15px;font-weight:650;font-size:13px}.btn.blue{background:#83abc5}.btn.light{background:#f7eaf0;color:#a8758c}.btnline{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
 .progress{height:8px;border-radius:20px;background:#f1e4e9;overflow:hidden;margin:8px 0}.progress span{height:100%;display:block;background:#d998b4;border-radius:20px}
-.nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(760px,100%);background:#fffefaee;backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:8px 5px calc(8px + env(safe-area-inset-bottom));display:flex;justify-content:space-around;z-index:5}.nav button{background:transparent;color:#9a8b93;font-size:10px;display:flex;flex-direction:column;align-items:center;gap:3px;padding:3px 4px;min-width:0}.nav button span{font-size:19px}.nav button.active{color:#bf819d;font-weight:750}
+.nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(760px,100%);background:#fffefaee;backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:8px 9px calc(9px + env(safe-area-inset-bottom));display:flex;justify-content:space-around;gap:6px;z-index:5}.nav button{flex:1;min-width:0;min-height:58px;border:1px solid #f0dfe7;border-radius:15px;background:var(--pink);color:var(--pinkink);font-size:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:5px 2px}.nav button:nth-child(odd){background:var(--blue);border-color:#d5e7f0;color:var(--blueink)}.nav button span{font-size:20px;line-height:1}.nav button.active{outline:2px solid #c6dce9;font-weight:800;box-shadow:0 2px 8px #b9cbd522}
 .hidden{display:none!important}.listitem{padding:10px 0;border-bottom:1px solid var(--line)}.listitem:last-child{border:0}.tag{font-size:10px;background:#eaf3fa;color:#6589a2;padding:4px 8px;border-radius:12px}.ringrow{display:grid;grid-template-columns:1fr 1fr;gap:9px}.ringbox{background:#fff;border-radius:14px;padding:11px}.ringbox label{font-size:12px}.ringbox input{margin-top:7px}.photo{width:100%;max-height:250px;object-fit:contain;border-radius:12px;background:#f7f4f5;margin-top:8px}.empty{padding:17px;text-align:center;color:#a49aa0;font-size:13px}
 footer{text-align:center;color:#b39aa7;font-size:11px;padding:8px 0 20px}
-@media(min-width:600px){.home-nav{grid-template-columns:repeat(3,minmax(0,1fr));max-width:760px;margin:auto}.home-dashboard{max-width:760px;margin:auto}}
+@media(min-width:600px){.home-dashboard{max-width:760px;margin:auto}}
 </style>
 </head>
 <body><div class="app">
@@ -70,14 +66,6 @@ footer{text-align:center;color:#b39aa7;font-size:11px;padding:8px 0 20px}
 </header>
 <main>
 <section id="home" class="page">
- <div class="home-nav">
-  <button data-go="home"><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1Z"/></svg>ホーム</button>
-  <button data-go="tasks"><svg viewBox="0 0 24 24"><path d="m4 6 1.5 1.5L8 5"/><path d="M11 6h9M4 12l1.5 1.5L8 11"/><path d="M11 12h9M4 18l1.5 1.5L8 17"/><path d="M11 18h9"/></svg>タスク管理</button>
-  <button data-go="english"><svg viewBox="0 0 24 24"><path d="M5 3h14v18H5z"/><path d="M8 7h8M8 11h8M8 15h4"/><path d="m12 16 2 2 4-5"/></svg>英語学習</button>
-  <button data-go="body"><svg viewBox="0 0 24 24"><path d="M12 21s-8-4.8-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6.2-8 11-8 11Z"/><path d="M4 12h4l2-3 3 6 2-3h5"/></svg>姿勢・ダイエット</button>
-  <button data-go="saved"><svg viewBox="0 0 24 24"><path d="M6 3h12a2 2 0 0 1 2 2v16l-8-4-8 4V5a2 2 0 0 1 2-2Z"/><path d="M9 9c0-2 3-2 3 0 0-2 3-2 3 0s-3 4-3 4-3-2-3-4Z"/></svg>保存・おすすめ</button>
-  <button data-go="hobby"><svg viewBox="0 0 24 24"><path d="M4 7h4l2-2h4l2 2h4v12H4z"/><circle cx="12" cy="13" r="4"/><circle cx="18" cy="9" r=".7"/></svg>趣味・子ども</button>
- </div>
  <div class="home-dashboard">
   <h2>Today's Dashboard ♡</h2>
   <div class="daily-card">
@@ -89,14 +77,15 @@ footer{text-align:center;color:#b39aa7;font-size:11px;padding:8px 0 20px}
   </div>
   <div class="card blue"><h3>今日の記録</h3><p id="homeSummary">体重とリングを記録して、日々の変化を残そう。</p></div>
   <div class="card pink"><h3>週間の振り返り</h3><p id="homeWeekly">今週の目標や記録を、ここで確認しよう。</p><button class="btn light" data-go="review">振り返りを見る</button></div>
+  <div class="card blue"><h3>趣味・子どもメモ</h3><p>カメラ・DWE・育児の記録はこちら。</p><button class="btn blue" data-go="hobby">メモを開く</button></div>
  </div>
 </section>
 <section id="tasks" class="page hidden">
  <h2>タスク管理 ♡</h2>
  <div class="card pink">
-  <div class="row"><h3>タスクを追加</h3><span class="pill">To-do</span></div>
+  <div class="row"><h3 id="taskFormTitle">タスクを追加</h3><span class="pill">To-do</span></div>
   <input id="taskInput" type="text" placeholder="例：子どものお出かけ準備">
-  <div class="btnline"><input id="taskDate" type="date" style="flex:1"><button class="btn" id="addTask">追加する</button></div>
+  <div class="btnline"><input id="taskDate" type="date" style="flex:1"><button class="btn" id="addTask">追加する</button><button class="btn light hidden" id="cancelTaskEdit" type="button">キャンセル</button></div>
  </div>
  <div class="card"><div class="row"><h3>今日・未完了</h3><span class="pill" id="taskCount">0件</span></div><div id="taskList"></div></div>
  <div class="card blue"><h3>週間目標</h3><textarea id="weeklyGoals" placeholder="今週の目標を書こう。例：カメラ、DWE、英語、姿勢改善"></textarea><button class="btn blue" id="saveGoals">週間目標を保存</button></div>
@@ -122,9 +111,10 @@ footer{text-align:center;color:#b39aa7;font-size:11px;padding:8px 0 20px}
 </section>
 <section id="saved" class="page hidden">
  <h2>保存・おすすめ ♡</h2>
- <div class="card blue"><h3>Xの投稿を保存</h3><input id="xTitle" placeholder="投稿の内容・メモ"><input id="xUrl" placeholder="投稿URL" style="margin-top:8px"><select id="xCategory" style="margin-top:8px"><option>日本のニュース</option><option>登録アカウント</option><option>育児ライフハック</option></select><button class="btn blue" id="addX" style="margin-top:8px">保存</button></div>
+ <div class="card blue"><h3>おすすめ投稿</h3><p class="muted">見つけたおすすめX投稿のURLを登録して、ここにまとめておけるよ。</p><input id="xTitle" placeholder="投稿の内容・メモ"><input id="xUrl" placeholder="投稿URL" style="margin-top:8px"><select id="xCategory" style="margin-top:8px"><option>日本のニュース</option><option>育児ライフハック</option><option>暮らしのおすすめ</option></select><button class="btn blue" id="addX" style="margin-top:8px">おすすめに追加</button><div id="recommendedList" style="margin-top:12px"></div></div>
+ <div class="card pink"><h3>登録アカウントの投稿</h3><p class="muted">好きなXアカウントを複数登録し、そのアカウントの投稿URLを保存して一覧にできるよ。自動取得ではなく手動登録方式だよ。</p><div class="btnline"><input id="accountHandle" type="text" placeholder="@アカウント名"><button class="btn" id="addAccount">アカウント登録</button></div><div id="accountList" style="margin-top:10px"></div><div class="divider" style="height:1px;background:var(--line);margin:12px 0"></div><input id="accountPostTitle" placeholder="投稿の内容・メモ"><input id="accountPostUrl" placeholder="投稿URL" style="margin-top:8px"><select id="accountPostOwner" style="margin-top:8px"></select><button class="btn" id="addAccountPost" style="margin-top:8px">このアカウントの投稿を追加</button><div id="accountPostsList" style="margin-top:12px"></div></div>
  <div class="card pink"><h3>YouTube動画を保存</h3><input id="ytTitle" placeholder="動画タイトル・メモ"><input id="ytUrl" placeholder="YouTube URL" style="margin-top:8px"><select id="ytCategory" style="margin-top:8px"><option>英語</option><option>育児・DWE</option><option>美容・健康</option><option>趣味</option><option>その他</option></select><button class="btn" id="addYt" style="margin-top:8px">保存</button></div>
- <div class="card"><h3>保存したもの</h3><div id="savedList"></div><p class="muted">XのブックマークやYouTubeの「後で見る」を直接自動取得する機能は未実装。URLを貼り付けて整理する方式だよ。</p></div>
+ <div class="card"><h3>保存したYouTube動画</h3><div id="savedList"></div><p class="muted">Xのタイムラインやブックマークの自動取得は未対応。Xの投稿は上のおすすめ投稿・登録アカウント欄にURLを追加して整理する方式だよ。</p></div>
 </section>
 <section id="hobby" class="page hidden">
  <h2>趣味・子ども ♡</h2>
@@ -142,21 +132,22 @@ footer{text-align:center;color:#b39aa7;font-size:11px;padding:8px 0 20px}
 <nav class="nav">
  <button class="active" data-go="home"><span>⌂</span>ホーム</button>
  <button data-go="tasks"><span>☷</span>タスク</button>
- <button data-go="english"><span>♡</span>英語</button>
+ <button data-go="english"><span>▤</span>英語</button>
  <button data-go="body"><span>♡</span>ボディ</button>
- <button data-go="saved"><span>▤</span>保存</button>
+ <button data-go="saved"><span>▣</span>保存</button>
 </nav>
 </div>
 <script>
 const KEY='mlm_v1';
-const defaultData={tasks:[],routines:['フォームローラー','プランク（整体の指示に従う）','骨盤まわりのケア','腸腰筋ストレッチ','ドローイン','猫背・巻き肩ストレッチ'],routineDone:[],weights:[],rings:[],saved:[],weeklyGoals:'',cameraMemo:'',kidsMemo:'',ideaMemo:'',reviewMemo:''};
-let data={...defaultData,...JSON.parse(localStorage.getItem(KEY)||'{}')};
+const defaultData={tasks:[],routines:['フォームローラー','プランク（整体の指示に従う）','骨盤まわりのケア','腸腰筋ストレッチ','ドローイン','猫背・巻き肩ストレッチ'],routineDone:[],weights:[],rings:[],saved:[],accounts:[],weeklyGoals:'',cameraMemo:'',kidsMemo:'',ideaMemo:'',reviewMemo:''};
+let data={...defaultData,...JSON.parse(localStorage.getItem(KEY)||'{}')};data.accounts=data.accounts||[];
 function save(){localStorage.setItem(KEY,JSON.stringify(data));render();}
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function today(){return new Date().toISOString().slice(0,10)}
 function show(id){document.querySelectorAll('.page').forEach(x=>x.classList.toggle('hidden',x.id!==id));document.querySelectorAll('[data-go]').forEach(x=>x.classList.toggle('active',x.dataset.go===id));window.scrollTo(0,0);}
 document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.go)));
 const routineNames=data.routines;
+let editingTaskId=null;
 function render(){
  const open=data.tasks.filter(t=>!t.done);document.getElementById('statTasks').textContent=`${data.tasks.filter(t=>t.done).length}/${data.tasks.length}`;
  document.getElementById('statWeight').textContent=data.weights.length?`${data.weights.at(-1).value} kg`:'— kg';
@@ -167,13 +158,20 @@ function render(){
  document.getElementById('homeSummary').textContent=`体重：${data.weights.length?data.weights.at(-1).value+' kg':'未記録'} ／ リング：${r? r.done+'/3':'未記録'}`;
  document.getElementById('homeWeekly').textContent=data.weeklyGoals||'今週の目標をタスク管理から登録してね。';
  document.getElementById('taskCount').textContent=`${open.length}件`;
- document.getElementById('taskList').innerHTML=data.tasks.map(t=>`<div class="listitem row"><label class="check" style="flex:1"><input type="checkbox" data-task="${t.id}" ${t.done?'checked':''}><span style="${t.done?'text-decoration:line-through;color:#aaa':''}">${esc(t.title)}</span></label><button class="btn light" data-del="${t.id}">削除</button></div>`).join('')||'<div class="empty">タスクを追加してね。</div>';
+ document.getElementById('taskList').innerHTML=data.tasks.map(t=>`<div class="listitem"><div class="row"><label class="check" style="flex:1"><input type="checkbox" data-task="${t.id}" ${t.done?'checked':''}><span style="${t.done?'text-decoration:line-through;color:#aaa':''}">${esc(t.title)}</span></label><div class="btnline" style="margin:0;flex-wrap:nowrap"><button class="btn blue" data-edit="${t.id}">編集</button><button class="btn light" data-del="${t.id}">削除</button></div></div><p class="muted" style="margin:2px 0 0 30px">${esc(t.date||'日付なし')}</p></div>`).join('')||'<div class="empty">タスクを追加してね。</div>';
  document.getElementById('routineList').innerHTML=data.routines.map((t,i)=>`<label class="check"><input type="checkbox" data-routine="${i}" ${data.routineDone.includes(i)?'checked':''}>${esc(t)}</label>`).join('');
  document.getElementById('bodyChecks').innerHTML=data.routines.map((t,i)=>`<label class="check"><input type="checkbox" data-routine="${i}" ${data.routineDone.includes(i)?'checked':''}>${esc(t)}</label>`).join('');
  document.getElementById('weeklyGoals').value=data.weeklyGoals;
  document.getElementById('cameraMemo').value=data.cameraMemo;document.getElementById('kidsMemo').value=data.kidsMemo;document.getElementById('ideaMemo').value=data.ideaMemo;document.getElementById('reviewMemo').value=data.reviewMemo;
  document.getElementById('weightHistory').innerHTML=data.weights.slice(-7).reverse().map(w=>`<div class="listitem row"><span>${w.date}</span><b>${w.value} kg</b></div>`).join('');
- document.getElementById('savedList').innerHTML=data.saved.map((s,i)=>`<div class="listitem"><div class="row"><span class="tag">${esc(s.category)}</span><button class="btn light" data-sdel="${i}">削除</button></div><b>${esc(s.title)}</b><p><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url)}</a></p></div>`).join('')||'<div class="empty">保存した投稿・動画はここに並ぶよ。</div>';
+ const xItems=data.saved.filter(x=>x.type==='X');
+ const ytItems=data.saved.filter(x=>x.type==='YouTube');
+ const postHtml=(item,i)=>`<div class="listitem"><div class="row"><span class="tag">${esc(item.category||item.account||'X')}</span><button class="btn light" data-sdel="${data.saved.indexOf(item)}">削除</button></div><b>${esc(item.title)}</b><p><a href="${esc(item.url)}" target="_blank" rel="noopener">投稿を開く</a></p></div>`;
+ document.getElementById('recommendedList').innerHTML=xItems.filter(x=>x.category!=='登録アカウント'&&!x.account).map(postHtml).join('')||'<div class="empty">おすすめ投稿はまだないよ。</div>';
+ document.getElementById('accountList').innerHTML=data.accounts.map((a,i)=>`<div class="row listitem"><b>${esc(a)}</b><button class="btn light" data-account-del="${i}">削除</button></div>`).join('')||'<div class="empty">アカウントを登録してね。</div>';
+ document.getElementById('accountPostOwner').innerHTML=data.accounts.map(a=>`<option value="${esc(a)}">${esc(a)}</option>`).join('')||'<option value="">先にアカウントを登録してね</option>';
+ document.getElementById('accountPostsList').innerHTML=xItems.filter(x=>x.account).map(postHtml).join('')||'<div class="empty">登録アカウントの投稿はまだないよ。</div>';
+ document.getElementById('savedList').innerHTML=ytItems.map((item)=>`<div class="listitem"><div class="row"><span class="tag">${esc(item.category)}</span><button class="btn light" data-sdel="${data.saved.indexOf(item)}">削除</button></div><b>${esc(item.title)}</b><p><a href="${esc(item.url)}" target="_blank" rel="noopener">動画を開く</a></p></div>`).join('')||'<div class="empty">保存したYouTube動画はまだないよ。</div>';
  document.getElementById('weeklyReview').textContent=`登録タスク ${data.tasks.length}件／完了 ${data.tasks.filter(t=>t.done).length}件。体重記録 ${data.weights.length}回。リング記録 ${data.rings.length}回。`;
 }
 document.addEventListener('change',e=>{
@@ -181,15 +179,21 @@ document.addEventListener('change',e=>{
  if(e.target.dataset.routine!==undefined){const i=+e.target.dataset.routine;data.routineDone=e.target.checked?[...new Set([...data.routineDone,i])]:data.routineDone.filter(x=>x!==i);save();}
 });
 document.addEventListener('click',e=>{
- if(e.target.dataset.del){data.tasks=data.tasks.filter(t=>t.id!==e.target.dataset.del);save();}
+ if(e.target.dataset.del){data.tasks=data.tasks.filter(t=>t.id!==e.target.dataset.del);if(editingTaskId===e.target.dataset.del)resetTaskForm();save();}
+ if(e.target.dataset.edit){const t=data.tasks.find(x=>x.id===e.target.dataset.edit);if(t){editingTaskId=t.id;document.getElementById('taskInput').value=t.title;document.getElementById('taskDate').value=t.date||'';document.getElementById('taskFormTitle').textContent='タスクを編集';document.getElementById('addTask').textContent='変更を保存';document.getElementById('cancelTaskEdit').classList.remove('hidden');show('tasks');document.getElementById('taskInput').focus();}}
+ if(e.target.dataset.accountDel!==undefined){data.accounts.splice(+e.target.dataset.accountDel,1);save();}
  if(e.target.dataset.sdel!==undefined){data.saved.splice(+e.target.dataset.sdel,1);save();}
 });
-document.getElementById('addTask').onclick=()=>{let title=document.getElementById('taskInput').value.trim();if(!title)return;data.tasks.push({id:crypto.randomUUID(),title,date:document.getElementById('taskDate').value||today(),done:false});document.getElementById('taskInput').value='';save();};
+function resetTaskForm(){editingTaskId=null;document.getElementById('taskInput').value='';document.getElementById('taskDate').value='';document.getElementById('taskFormTitle').textContent='タスクを追加';document.getElementById('addTask').textContent='追加する';document.getElementById('cancelTaskEdit').classList.add('hidden');}
+document.getElementById('cancelTaskEdit').onclick=resetTaskForm;
+document.getElementById('addTask').onclick=()=>{let title=document.getElementById('taskInput').value.trim();if(!title)return;const date=document.getElementById('taskDate').value||today();if(editingTaskId){const t=data.tasks.find(x=>x.id===editingTaskId);if(t){t.title=title;t.date=date;}resetTaskForm();}else{data.tasks.push({id:crypto.randomUUID(),title,date,done:false});resetTaskForm();}save();};
 document.getElementById('saveGoals').onclick=()=>{data.weeklyGoals=document.getElementById('weeklyGoals').value;save();alert('週間目標を保存したよ ♡');};
 document.getElementById('saveWeight').onclick=()=>{let v=Number(document.getElementById('weightInput').value);if(!v)return;data.weights.push({date:today(),value:v});document.getElementById('weightInput').value='';save();};
 document.getElementById('saveRings').onclick=()=>{let vals=['move','exercise','stand'].map(id=>Number(document.getElementById(id).value));let done=vals.filter(v=>v>0).length;data.rings.push({date:today(),vals,done});document.getElementById('ringResult').textContent=`${done}/3`;save();};
 document.getElementById('addX').onclick=()=>addSaved('X','xTitle','xUrl','xCategory');
 document.getElementById('addYt').onclick=()=>addSaved('YouTube','ytTitle','ytUrl','ytCategory');
+document.getElementById('addAccount').onclick=()=>{let a=document.getElementById('accountHandle').value.trim();if(!a)return;if(!a.startsWith('@'))a='@'+a;if(!data.accounts.some(x=>x.toLowerCase()===a.toLowerCase()))data.accounts.push(a);document.getElementById('accountHandle').value='';save();};
+document.getElementById('addAccountPost').onclick=()=>{const title=document.getElementById('accountPostTitle').value.trim(),url=document.getElementById('accountPostUrl').value.trim(),account=document.getElementById('accountPostOwner').value;if(!title||!url||!account){alert('アカウント・投稿内容・URLを入力してね');return;}data.saved.unshift({type:'X',title,url,account,category:'登録アカウント'});document.getElementById('accountPostTitle').value='';document.getElementById('accountPostUrl').value='';save();};
 function addSaved(type,title,url,cat){let t=document.getElementById(title).value.trim(),u=document.getElementById(url).value.trim();if(!t||!u){alert('タイトルとURLを入力してね');return;}data.saved.unshift({type,title:t,url:u,category:document.getElementById(cat).value});document.getElementById(title).value='';document.getElementById(url).value='';save();}
 document.getElementById('saveCamera').onclick=()=>{data.cameraMemo=document.getElementById('cameraMemo').value;save();alert('保存したよ ♡')};
 document.getElementById('saveKids').onclick=()=>{data.kidsMemo=document.getElementById('kidsMemo').value;save();alert('保存したよ ♡')};
