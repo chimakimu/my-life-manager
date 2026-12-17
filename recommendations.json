@@ -1,8 +1,53 @@
 {
-  "updatedAt": "2026-12-16T13:14+00:00",
+  "updatedAt": "2026-12-17T01:18+00:00",
   "timezone": "Asia/Tokyo",
   "sourceNote": "RSSの見出し・配信元・掲載日・リンクのみを表示。記事本文は転載していません。",
   "items": [
+    {
+      "category": "news",
+      "title": "高市首相動静 2026年12月16日",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-16T23:48+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261217de92798",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "大阪 浪速区 多重事故で11人けが ひき逃げで捜査",
+      "publisher": "NHKニュース",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-16T22:54+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261217de92785",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "東京と地方の税収格差 高市首相と小池知事が会談 調整大詰め",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-16T21:39+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261217de92770",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "高市首相 G20サミット出席を終えアメリカから帰国",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-16T19:35+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261217de92762",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "日銀が金融政策決定会合 利上げを最終判断の見通し",
+      "publisher": "NHKニュース",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-16T19:09+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92721",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
     {
       "category": "news",
       "title": "文科省 科研費 過去最高の約3900億円計上で調整 来年度予算案",
@@ -64,51 +109,6 @@
       "publisherUrl": "",
       "publishedAt": "2026-12-16T03:16+00:00",
       "url": "https://news.web.nhk/newsweb/na/nd-20261216de92315",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "高市首相 トランプ大統領と会談“近く国家安保戦略発表”",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-16T02:14+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92201",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "高市首相動静12月15日",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-16T01:39+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92223",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "高市首相 日米首脳会談で“国家安保戦略近く発表”伝える",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-16T01:00+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92208",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "高市首相 G20で“世界のエネルギー強じん化に貢献”考え示す",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-15T20:24+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92179",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "与党 定数削減法案の会期内成立を 野党 関文科相ら追及",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-15T20:16+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92174",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
