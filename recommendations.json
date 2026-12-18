@@ -1,15 +1,114 @@
 {
-  "updatedAt": "2026-12-17T13:15+00:00",
+  "updatedAt": "2026-12-18T01:17+00:00",
   "timezone": "Asia/Tokyo",
   "sourceNote": "RSSの見出し・配信元・掲載日・リンクのみを表示。記事本文は転載していません。",
   "items": [
     {
       "category": "news",
-      "title": "【時系列でみる】アメリカ中間選挙、開票速報 民主、上下両院奪還へ 共和大敗、首席補佐官交代 - 毎日新聞",
-      "publisher": "毎日新聞",
-      "publisherUrl": "https://mainichi.jp",
-      "publishedAt": "2026-11-04T08:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yS25ianB2NXZ2WDA5TEtXRUlTeVJKS005SklvbzdZdU5JLWl0NXBjN3dsczF2Q3phWUFCOHZIWjNldEZ1cVB1WU1hNGtBN29FcF9hbXNTYl94MmtGQ3BYUkl4cVBTeENE?oc=5",
+      "title": "東関東道でバスと乗用車の事故 4人搬送 このうち2人意識なしか",
+      "publisher": "NHKニュース",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-18T01:12+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de93462",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "11月の消費者物価指数 去年の同じ月に比べて2.6％上昇",
+      "publisher": "NHKニュース",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-17T23:44+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de93417",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "高市首相動静 2026年12月17日",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-17T23:05+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de93451",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "東京と地方の税収格差是正へ きょう税制改正大綱決定",
+      "publisher": "NHKニュース",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-17T20:13+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de93423",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "陸自「私的訓練」事件 野党 きょうも国会質疑で追及へ",
+      "publisher": "NHKニュース",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-17T20:02+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de93424",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "18日に与党税制改正大綱決定を確認 自民 維新 税調幹部が会談",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-17T12:23+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261217de93338",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "パラオ大統領が来週来日へ 高市首相と首脳会談",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-17T11:10+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261217de93311",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "東京と地方の税収格差是正 再配分割合を約52％に引き上げへ",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-17T10:59+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261217de92770",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "連合 芳野会長“立民・民改 理念や政策すり合わせて結集を”",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-17T09:57+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261217de93286",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "自民税制調査会 再配分割合52％了承 18日税制改正大綱決定へ",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-17T09:50+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "高市首相 東京と地方の税収格差 自民党内の検討状況報告受ける",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-17T08:18+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261217de93164",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "東京と地方の税収格差是正 再配分する割合 約52％に引き上げへ",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-17T02:45+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261217de92873",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
@@ -40,15 +139,6 @@
       "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     },
     {
-      "category": "news",
-      "title": "【北海道】「地域の声を政策につなげる」臼木道連代表、玉木代表が札幌駅前で街頭演説 - 新・国民民主党",
-      "publisher": "新・国民民主党",
-      "publisherUrl": "https://new-kokumin.jp",
-      "publishedAt": "2026-09-26T07:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DNWF2TzV0Z2h6UHQ0V1NYYlRQU1lMR09vQVE3NExValptR1I4Uko0dUI0czRWUVdGa2wtS0VnU0l6ajhyRUhYbkFLc0hFOHFXMElQclZSR2pDX28?oc=5",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
       "category": "disaster",
       "title": "防災を『自分ごと』に。今考えたい防災と備え | SONAERU記事 | 環境経営の取り組み - パソナグループ",
       "publisher": "パソナグループ",
@@ -58,30 +148,12 @@
       "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     },
     {
-      "category": "news",
-      "title": "【主権者教育を考える・前編】若者と政治をどうつなぐか――主権者教育の原点と政治参加の入り口 - 立憲民主党",
-      "publisher": "立憲民主党",
-      "publisherUrl": "https://cdp-japan.jp",
-      "publishedAt": "2026-08-19T07:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHVFhjaURCR2laeDVfUDA4WnRxcktVUWl5bVFJSHRMcUFpSHh0NGZNMHVweTBkRjRROHg0VnA0VUZ5djMyeGJ6S3JsM1N2aThr?oc=5",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
       "category": "disaster",
       "title": "熊本地震に千葉豪雨…相次ぐ災害、対策の司令塔「防災庁」にできることは？ 縦割り行政は変えられる？ - 東京新聞",
       "publisher": "東京新聞",
       "publisherUrl": "https://www.tokyo-np.co.jp",
       "publishedAt": "2026-08-15T07:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11UUp0dEoyeldVaUtOX2JCcDVsLWJRdlZtbGd3UTN0TzVUODUwSWE3clA1WWtoSmdzZWc5TkUxQWZYVUR5dGlySHo3ODdqTFpYMEhB?oc=5",
-      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
-    },
-    {
-      "category": "disaster",
-      "title": "令和８年熊本地震非常災害対策本部会議 - 首相官邸",
-      "publisher": "首相官邸",
-      "publisherUrl": "https://www.kantei.go.jp",
-      "publishedAt": "2026-08-12T07:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrNWJWaFBhU1ZhX2VzdDNxS2V2SFpGRlZKMFdPTEN4SFN2aE1icWJxcWVJMWFTVUhnNExGdHJXVmh2anc5S3NoX0dmVWZZYWRVWm9MSWlRR0hnUTZnT091aUMyaV84cmVLU2preVlka1lsZw?oc=5",
       "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     },
     {
@@ -103,89 +175,14 @@
       "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     },
     {
-      "category": "news",
-      "title": "マクロスコープ：与野党合意でも根強い国会延長論、予算編成作業は「予定通り」と関係者 - Reuters",
-      "publisher": "Reuters",
-      "publisherUrl": "https://www.reuters.com",
-      "publishedAt": "2026-07-05T07:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdllFazV2RlByaEx2ZDRnaWNRNHlfT1RtSkpOY2VQd0pXU0ZUUnY4S1J4OXdIdE96UTEzeTNGR01iZUJqUW56eUgyY3lISGIxejRTVm11VkJXUkpoOE5hVjZ2V25CU21yTE9EYXFHbHozQnR1YmxNZzRLVlNOS21WRGR5aw?oc=5",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "「武器」輸出解禁、日本の安保政策は大きな転換点…首相「防衛装備面で支え合うパートナー重要」 - 読売新聞",
-      "publisher": "読売新聞",
-      "publisherUrl": "https://www.yomiuri.co.jp",
-      "publishedAt": "2026-04-21T07:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAyYXBsS0UyMm1hVVZwbDQzOHlpVFFMT1ktbGYxbldjdFFiUmM0bi1WLU9TUFFoUnlNSlBEWFZkcHlhVXNYN0FTYnNoN2JvRnozbVotLUN6MEZBMVY1Yy1PeVhmMnBfdw?oc=5",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "首相は人に会わない？自民党組織の崩壊と背中合わせの「高市1強」の内実 - ダイヤモンド・オンライン",
-      "publisher": "ダイヤモンド・オンライン",
-      "publisherUrl": "https://diamond.jp",
-      "publishedAt": "2026-03-13T07:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9hOS1CdGNmekV1bWxMaXVLTnd5ODN6MG9qV2RaRVlpWkdIXzlzckpRRmJPcXU2eXk3NjdaTkp1VU5odVJsQlZNRWVsUUI?oc=5",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "第221回国会における高市早苗内閣総理大臣施政方針演説 | 政策 | ニュース - 自由民主党",
-      "publisher": "自由民主党",
-      "publisherUrl": "https://www.jimin.jp",
-      "publishedAt": "2026-02-20T08:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Yc1ZFTm94Zld0bER5ODVTVXV6T21ad281S0R3dGJZS1dLYXZRMVBwaTRiZU9WcjVKT3FBRzlDZnpzVndoUFpIdXdWSnJralhzY2RvbEFTNA?oc=5",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "第105代内閣総理大臣指名をうけて高市内閣総理大臣記者会見 | 記者会見 | ニュース - 自由民主党",
-      "publisher": "自由民主党",
-      "publisherUrl": "https://www.jimin.jp",
-      "publishedAt": "2026-02-18T08:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HeTRRWnltZGs1T1ZGdjJVdlphTnNuMldWOUFvMl9tamphWXlSSDhOOTBNaTZ1U3JRSlcwclJvc1J0eS01ckYxX3RWSERmcXlLakhodHF3?oc=5",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "圧勝の高市自民、中国の出方は？ 中国識者が語る「ニューノーマル」 [高市早苗首相 自民党総裁] - 朝日新聞",
-      "publisher": "朝日新聞",
-      "publisherUrl": "https://www.asahi.com",
-      "publishedAt": "2026-02-16T08:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45RERRY3hwdFZYNVl5T21DUTdxdFBTRm45TGdXSFlkdVZULUdVV1ozUDg1QkpMelVyT1B4ZTQ0WnRUUGtlZW1wYlQ4OUx1Zl8yZUx0dFVFZVA3YlBDM2RKVG8yeWE5Nzg?oc=5",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "マクロスコープ：高市氏を待つ大所帯ゆえの「リスク」 党内ガバナンスは政策実現に影響 - Reuters",
-      "publisher": "Reuters",
-      "publisherUrl": "https://www.reuters.com",
-      "publishedAt": "2026-02-11T08:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZndmWmwxdWx5UkRlNGplZzFua1BjTWwxaUdEdzVmUGhxMkxYVjlZSXNuQ0l1YldCQkpGMzRTSzEteW9BZ2cwdXNVd3ZOY3Y2cl85THR5cGNhZEVtWHNjX082dVVmR3UwZkhkd0dEYjhhdF9KZ3V1RHRTYjhQa29nTlJuNA?oc=5",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "マクロスコープ：高市首相人気の要因と課題 選挙後に待つ「ジレンマ」 - Reuters",
-      "publisher": "Reuters",
-      "publisherUrl": "https://www.reuters.com",
-      "publishedAt": "2026-02-05T08:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95eU9zUldVUTNlUV80b2ZNMnl3ejNxei0xRmRtMURlSnhDdUtXRmlRNFhoV3FQaFVvNld6TUJpcjI0Y2UzMGxMS3Q3ejlUUzB3RVdlbVBTSkFMckZtMmU3V3Vnb2p4clRWU0h1WHFTd0JCRmVBT0Y0WUpPY25HZw?oc=5",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "子どもの貧困対策、主要政党の本気度は？政党アンケートから読み解く #衆議院議員選挙（末冨芳） - エキスパート - Yahoo!ニュース",
-      "publisher": "Yahoo!ニュース",
-      "publisherUrl": "https://news.yahoo.co.jp",
-      "publishedAt": "2026-02-01T08:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWHI2dVVuYVR3OG5FZHRoS19oV1lwVk8wbDZKSU13a21UbjA5ajB5dXJzelRwekh4eFBwZnJOU1JVRDBqdVJHekRsby1ROHY3Q0F6Z2RDbm0xUzRvWGtFRGV0T3NSc3BOUnE4V3lFaVFiVHZGTEdwTmRvdDhNOEtBcFg2SEpnU2sy?oc=5",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+      "category": "disaster",
+      "title": "令和8年熊本地震》現場取材で発覚！避難所で生じる“リアルと格差”「プライバシーが保てない」猛追する新たな脅威も（2ページ目 - 週刊女性PRIME",
+      "publisher": "週刊女性PRIME",
+      "publisherUrl": "https://www.jprime.jp",
+      "publishedAt": "2026-07-31T07:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xMlprVVpoTFdFV3RWR2xQMmRQUGRFSjVoRERRcGJwbU1BNTVUaEIzMml5dDhFZWcycjQtRkVEcDFLZWVaSGVMblJoZ2VjTnZrdHB3aDQ0Rmw?oc=5",
+      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     }
   ],
-  "fetchWarnings": [
-    "NHKニュース: HTTPError",
-    "NHK政治: HTTPError"
-  ]
+  "fetchWarnings": []
 }
