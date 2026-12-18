@@ -1,24 +1,96 @@
 {
-  "updatedAt": "2026-12-18T01:17+00:00",
+  "updatedAt": "2026-12-18T13:11+00:00",
   "timezone": "Asia/Tokyo",
   "sourceNote": "RSSの見出し・配信元・掲載日・リンクのみを表示。記事本文は転載していません。",
   "items": [
     {
       "category": "news",
-      "title": "東関東道でバスと乗用車の事故 4人搬送 このうち2人意識なしか",
+      "title": "【地震速報】北海道で震度5強 若干の海面変動も被害の心配なし",
       "publisher": "NHKニュース",
       "publisherUrl": "",
-      "publishedAt": "2026-12-18T01:12+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261218de93462",
+      "publishedAt": "2026-12-18T13:02+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de93994",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
       "category": "news",
-      "title": "11月の消費者物価指数 去年の同じ月に比べて2.6％上昇",
+      "title": "参議院政治改革特別委員会 企業・団体献金規制法案で質疑",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-18T11:53+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de93983",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "参院自民“定数削減法案審議入りを”立民“集中審議開催を”",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-18T11:40+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de93986",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "自民 参議院国対“定数法案21日審議入りできず 成立に全力”",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-18T11:39+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de93996",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "高市首相 安保3文書の決定受け“強い覚悟と責任を持って実行”",
       "publisher": "NHKニュース",
       "publisherUrl": "",
-      "publishedAt": "2026-12-17T23:44+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261218de93417",
+      "publishedAt": "2026-12-18T10:52+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de93683",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "自民 維新 税制改正大綱決定 私たちの暮らしは？ 地域は？",
+      "publisher": "NHKニュース",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-18T10:40+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de93423",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "70歳以上の医療費の窓口負担 自民会合で負担増に慎重意見も",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-18T08:03+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de93750",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "特別交付税 12月分は4037億円 熊本地震で過去2番目の規模に",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-18T07:42+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de93749",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "関文科相 “速やかな法案審議へ丁寧に説明重ねる”",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-18T06:36+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de93738",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "国連加盟70年 高市首相 “分断危機の今こそ責任果たす”",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-18T06:10+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de93707",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
@@ -32,83 +104,11 @@
     },
     {
       "category": "news",
-      "title": "東京と地方の税収格差是正へ きょう税制改正大綱決定",
-      "publisher": "NHKニュース",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-17T20:13+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261218de93423",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
       "title": "陸自「私的訓練」事件 野党 きょうも国会質疑で追及へ",
-      "publisher": "NHKニュース",
+      "publisher": "NHK政治",
       "publisherUrl": "",
       "publishedAt": "2026-12-17T20:02+00:00",
       "url": "https://news.web.nhk/newsweb/na/nd-20261218de93424",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "18日に与党税制改正大綱決定を確認 自民 維新 税調幹部が会談",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-17T12:23+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261217de93338",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "パラオ大統領が来週来日へ 高市首相と首脳会談",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-17T11:10+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261217de93311",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "東京と地方の税収格差是正 再配分割合を約52％に引き上げへ",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-17T10:59+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261217de92770",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "連合 芳野会長“立民・民改 理念や政策すり合わせて結集を”",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-17T09:57+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261217de93286",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "自民税制調査会 再配分割合52％了承 18日税制改正大綱決定へ",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-17T09:50+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261217de93300",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "高市首相 東京と地方の税収格差 自民党内の検討状況報告受ける",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-17T08:18+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261217de93164",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "東京と地方の税収格差是正 再配分する割合 約52％に引き上げへ",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-17T02:45+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261217de92873",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
@@ -140,6 +140,15 @@
     },
     {
       "category": "disaster",
+      "title": "京都府南部の職員「熊本地震派遣」 被害状況調査・学校・福祉避難所の現場で得た教訓とは - 京都新聞デジタル",
+      "publisher": "京都新聞デジタル",
+      "publisherUrl": "https://www.kyoto-np.co.jp",
+      "publishedAt": "2026-09-29T07:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLaDJHaUtNTlAzWDZNZDk0YXMxYS1RRXh2UUp6ZUswVU9lUEVId0ZLem1iYUJyekdSUzBnbUwzSGtBRlA0cS1MaXp1T3lGSlljUVg0YTJEZ0c?oc=5",
+      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
+    },
+    {
+      "category": "disaster",
       "title": "防災を『自分ごと』に。今考えたい防災と備え | SONAERU記事 | 環境経営の取り組み - パソナグループ",
       "publisher": "パソナグループ",
       "publisherUrl": "https://www.pasonagroup.co.jp",
@@ -167,20 +176,11 @@
     },
     {
       "category": "disaster",
-      "title": "【熊本地震】「3度の食事はどれも500ミリリットルの水とパン一つ」 プライバシーない雑魚寝、断水でトイレに一苦労…識者「前回の地震から10年。避難所は改革されていない」 - 南日本新聞",
-      "publisher": "南日本新聞",
-      "publisherUrl": "https://373news.com",
-      "publishedAt": "2026-08-01T07:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBjZmVYV1ZHOFdNSDFiWmdvU0c3Rm1EZkE3OUR5NXJKVzB4Qm50WUdVbVZnc0lfUGNTWFg4ZEtwVXkwcUEzQ1RHMUZfZUdKTnlxN2I0WHoxVQ?oc=5",
-      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
-    },
-    {
-      "category": "disaster",
-      "title": "令和8年熊本地震》現場取材で発覚！避難所で生じる“リアルと格差”「プライバシーが保てない」猛追する新たな脅威も（2ページ目 - 週刊女性PRIME",
-      "publisher": "週刊女性PRIME",
-      "publisherUrl": "https://www.jprime.jp",
-      "publishedAt": "2026-07-31T07:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xMlprVVpoTFdFV3RWR2xQMmRQUGRFSjVoRERRcGJwbU1BNTVUaEIzMml5dDhFZWcycjQtRkVEcDFLZWVaSGVMblJoZ2VjTnZrdHB3aDQ0Rmw?oc=5",
+      "title": "熊本地震 避難長期化で生活環境改善へ “ふるさと防災職員”が訪問 - テレ朝NEWS",
+      "publisher": "テレ朝NEWS",
+      "publisherUrl": "https://news.tv-asahi.co.jp",
+      "publishedAt": "2026-08-07T07:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pZmlVeTUxWGVWaWtCSW56aHZZRHFxYm0tZnBtZG5laG5mUHFXQVU4djNJYzRoMjRXM1BkbTBlZDV2ZGhON3FBUFR3WmFVZmItM1FGdE9lZW12ZTk0d2REZXVCQkd4VnBCLURkMkZYbnpmdw?oc=5",
       "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     }
   ],
