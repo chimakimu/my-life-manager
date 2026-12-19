@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-19T01:16+00:00",
+  "updatedAt": "2026-12-19T13:00+00:00",
   "timezone": "Asia/Tokyo",
   "sourceNote": "RSSの見出し・配信元・掲載日・リンクのみを表示。記事本文は転載していません。",
   "items": [
     {
       "category": "news",
-      "title": "後発地震注意情報発表 気象庁と防災庁“日頃の備え確認を”",
+      "title": "容疑者が生成AIでねつ造の証拠を提出か 検察庁捜査の脱税事件",
       "publisher": "NHKニュース",
       "publisherUrl": "",
-      "publishedAt": "2026-12-19T01:01+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261219de94102",
+      "publishedAt": "2026-12-19T10:36+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261219de94303",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
       "category": "news",
-      "title": "対象182自治体は 北海道・東北・関東7道県 後発地震注意情報",
+      "title": "北海道東方沖でM7の地震 「後発地震注意情報」発表 備え確認を",
       "publisher": "NHKニュース",
       "publisherUrl": "",
-      "publishedAt": "2026-12-19T00:42+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261218de94083",
+      "publishedAt": "2026-12-19T10:03+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261219de94188",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
@@ -38,15 +38,6 @@
       "publishedAt": "2026-12-18T19:48+00:00",
       "url": "https://news.web.nhk/newsweb/na/nd-20261219de94115",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "disaster",
-      "title": "北海道・三陸沖後発地震注意情報に関する情報まとめ（情報の表示地域：東京都杉並区） - Yahoo!ニュース - Howl.link",
-      "publisher": "Howl.link",
-      "publisherUrl": "https://t.co",
-      "publishedAt": "2026-12-18T16:54+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1SamJQMjdEWU5mZ0ZPTHBYbVdiNDJhZVNHam90NDNjSThSSUJXODJDd2c2NGFEWm5FWThr?oc=5",
-      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     },
     {
       "category": "news",
@@ -172,6 +163,15 @@
       "publisherUrl": "https://www.pasonagroup.co.jp",
       "publishedAt": "2026-08-28T09:42+00:00",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZDgyWlIxbzNrQk9Yc1dWZkFCQmhjVlc4Rk0wc0pPX2dISXFSTWRFVFBMWDZwU214WUZNUWpZTVBjSnhsRTFOQVBvSGszX1c0MXFXVUZVRXFKNUtMbm4ydlhzcGNUelhEM0g4ci1pQ0Q5dEV3VVNTRWhWQjhoZ0lBM1EycmQ0Nk8w?oc=5",
+      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
+    },
+    {
+      "category": "disaster",
+      "title": "非常口マークは色で意味が変わる⇨「これむちゃくちゃ大事」の声、警視庁が投稿 - ハフポスト",
+      "publisher": "ハフポスト",
+      "publisherUrl": "https://www.huffingtonpost.jp",
+      "publishedAt": "2026-08-25T07:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9SdUgzaTdUUnFaY01tY0x0eFpBbjBwQnRnQ2UzcFRXWFhUeEE0dTM5Y25oa2xGdHU5RkFSM0FVaFpWY29IRmxUamtZenA4Q0dIa2tsWm8wY1F3V3A2MVNJYXh3YzFSRkN1bHBhT3NHcTl0Z2pqSnpDdw?oc=5",
       "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     },
     {
