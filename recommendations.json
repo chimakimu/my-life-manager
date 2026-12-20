@@ -1,25 +1,34 @@
 {
-  "updatedAt": "2026-12-19T13:00+00:00",
+  "updatedAt": "2026-12-20T01:14+00:00",
   "timezone": "Asia/Tokyo",
   "sourceNote": "RSSの見出し・配信元・掲載日・リンクのみを表示。記事本文は転載していません。",
   "items": [
     {
       "category": "news",
-      "title": "容疑者が生成AIでねつ造の証拠を提出か 検察庁捜査の脱税事件",
-      "publisher": "NHKニュース",
+      "title": "福島第一原発廃炉を地元経済発展に 政策パッケージ作成へ 政府",
+      "publisher": "NHK政治",
       "publisherUrl": "",
-      "publishedAt": "2026-12-19T10:36+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261219de94303",
+      "publishedAt": "2026-12-19T22:27+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261219de94414",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
       "category": "news",
-      "title": "北海道東方沖でM7の地震 「後発地震注意情報」発表 備え確認を",
+      "title": "「後発地震注意情報」もし地震起きても すぐ避難できる準備を",
       "publisher": "NHKニュース",
       "publisherUrl": "",
-      "publishedAt": "2026-12-19T10:03+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261219de94188",
+      "publishedAt": "2026-12-19T20:38+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261219de94390",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "disaster",
+      "title": "北海道・三陸沖後発地震注意情報に関する情報まとめ - Yahoo!ニュース",
+      "publisher": "Yahoo!ニュース",
+      "publisherUrl": "https://news.yahoo.co.jp",
+      "publishedAt": "2026-12-19T03:18+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DcnVWWUJwbUlfV2g5bEZBRmNMZHFJUWs0SEdxSk12czVxYjFHZ01oX0prLWFEQ0thWDAtWWlyaU1lbkxlLThjRjJvdjMtd19n?oc=5",
+      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     },
     {
       "category": "disaster",
@@ -145,15 +154,6 @@
       "publisherUrl": "https://jp.weforum.org",
       "publishedAt": "2026-10-22T02:36+00:00",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONVpQdGpkcEZ6VFQwOVRVTnVqTGkzV1RseFVhYnZXMmlDLVh1Nnd4alVocEZSNFIwTFZ2aFFlbUFwQmRQR3lEUFRnNXd0cnAzN0hqa3JXYVpyRkc3VDBzc2hJNF80WWRYLWZkczl3ei14NDJ3RjVKX0tSWFJkb2VJNFRndnVLY1FqM0pqdk1yTlNfa25JTVRpRzF5dnJOQWpD?oc=5",
-      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
-    },
-    {
-      "category": "disaster",
-      "title": "京都府南部の職員「熊本地震派遣」 被害状況調査・学校・福祉避難所の現場で得た教訓とは - 京都新聞デジタル",
-      "publisher": "京都新聞デジタル",
-      "publisherUrl": "https://www.kyoto-np.co.jp",
-      "publishedAt": "2026-09-29T07:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLaDJHaUtNTlAzWDZNZDk0YXMxYS1RRXh2UUp6ZUswVU9lUEVId0ZLem1iYUJyekdSUzBnbUwzSGtBRlA0cS1MaXp1T3lGSlljUVg0YTJEZ0c?oc=5",
       "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     },
     {
