@@ -1,8 +1,71 @@
 {
-  "updatedAt": "2026-12-23T01:24+00:00",
+  "updatedAt": "2026-12-23T13:18+00:00",
   "timezone": "Asia/Tokyo",
   "sourceNote": "RSSの見出し・配信元・掲載日・リンクのみを表示。記事本文は転載していません。",
   "items": [
+    {
+      "category": "news",
+      "title": "高市首相 陸自死亡事件「もう少し早く報告あればよかった」",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-23T13:05+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96529",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "ＡＩ生成選挙ポスター規制求める意見書可決 兵庫 尼崎市議会",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-23T12:49+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96484",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "臨時国会閉会 消費税減税法・定数削減法など成立 閣僚追及も",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-23T12:42+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96498",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "2027年度予算案 総額151.7兆円で過去最大 税収の大幅増見込む",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-23T08:11+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "村山元首相 中国 盧溝橋訪問 “正しい歴史認識に重要なこと”",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-23T06:31+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261222de95614",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "学校医などの公務災害補償改正法 参院文教委で可決",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-23T05:59+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96180",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "参院与野党6党 国会議員パーティーへの官僚出席自粛申し合わせ",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-23T03:56+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96176",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
     {
       "category": "news",
       "title": "高市首相動静 2026年12月22日",
@@ -10,24 +73,6 @@
       "publisherUrl": "",
       "publishedAt": "2026-12-23T00:15+00:00",
       "url": "https://news.web.nhk/newsweb/na/nd-20261223de96045",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "トランプ大統領とイスラエルのアイゼンコット首相が会談",
-      "publisher": "NHKニュース",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-22T23:49+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96019",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "けさも各地冷え込み 路面凍結による事故に注意を",
-      "publisher": "NHKニュース",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-22T21:58+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96034",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
@@ -42,7 +87,7 @@
     {
       "category": "news",
       "title": "国会きょう会期末 定数削減法案採決なら可決・成立の公算大",
-      "publisher": "NHKニュース",
+      "publisher": "NHK政治",
       "publisherUrl": "",
       "publishedAt": "2026-12-22T21:22+00:00",
       "url": "https://news.web.nhk/newsweb/na/nd-20261223de96036",
@@ -65,124 +110,9 @@
       "publishedAt": "2026-12-22T11:36+00:00",
       "url": "https://news.web.nhk/newsweb/na/nd-20261222de95490",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "高市首相 SDGs取り組み加速へ 2027年中をめどに指針改定を指示",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-22T10:21+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261222de95684",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "廃炉閣僚会議 \"政策パッケージ議論開始\" 廃炉工程表改訂検討へ",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-22T10:01+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261222de95456",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "来年度予算案の編成大詰め 閣僚折衝始まる",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-22T09:44+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261222de95556",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "自民 鈴木幹事長 首相の政権運営評価 総裁選は“行間読んで”",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-22T09:43+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261222de95919",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "自民 総理大臣国会出席 本会議や予算委員会など限定を 提言案",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-22T07:18+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261222de95692",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "disaster",
-      "title": "【後発地震注意情報】北海道～関東が対象、全182自治体の一覧と今やるべきことを防災士が解説（植松愛実） - エキスパート - Yahoo!ニュース",
-      "publisher": "Yahoo!ニュース",
-      "publisherUrl": "https://news.yahoo.co.jp",
-      "publishedAt": "2026-12-18T22:02+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd05NaXVjdGp5ZUV5eXYta3p6Z2dSQlhabW90NTBlQVN2a2xmUG53Z1NVWGxDWjRfaV9wRl9HcWNtSm8wSGk0VmprMjhZcHZ2a0tNZzFCdHBqcURucU05U2gzTTh1My1tN1B0ZWVIeVRhYTM0TS01N3p4WHhESTRKbXlaYWd4VkR1?oc=5",
-      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
-    },
-    {
-      "category": "disaster",
-      "title": "北海道・三陸沖後発地震注意情報に関する情報まとめ - Yahoo!ニュース",
-      "publisher": "Yahoo!ニュース",
-      "publisherUrl": "https://news.yahoo.co.jp",
-      "publishedAt": "2026-12-18T15:19+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DcnVWWUJwbUlfV2g5bEZBRmNMZHFJUWs0SEdxSk12czVxYjFHZ01oX0prLWFEQ0thWDAtWWlyaU1lbkxlLThjRjJvdjMtd19n?oc=5",
-      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
-    },
-    {
-      "category": "disaster",
-      "title": "細野大臣 全国民に「緊急要請」その内容は？食料・水・トイレの備え #エキスパートトピ（矢野きくの） - エキスパート - Yahoo!ニュース",
-      "publisher": "Yahoo!ニュース",
-      "publisherUrl": "https://news.yahoo.co.jp",
-      "publishedAt": "2026-10-27T07:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLVZDdXhJQjB2U081ZVJBOWFlN3ltYUdrSnplTHJpWlV1bm9nRmxoX2FGMU00NGhPTWhaYmtPN0JEOEREQmlrN1dRTXA3RFZSWE4xbGFjRWRiQ3FURmRnYWhsQW4yNW1HNS14MFlmR0NzUEtTWXM1eUpzZnBzQ0VrNDBaVXJlUkR3?oc=5",
-      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
-    },
-    {
-      "category": "disaster",
-      "title": "大地震の前触れ？ 北海道・三陸沖後発地震注意情報とは - 読売新聞",
-      "publisher": "読売新聞",
-      "publisherUrl": "https://www.yomiuri.co.jp",
-      "publishedAt": "2026-10-26T07:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IVHdlT0s4ajBzSFlyY2VvSGlKMmVJQjFGTHMxczJEVTdaaTJ3S0luUVgzMjBnc21kYWdNZ0pvYVhQVE1qcVdtR1pSb2hjMHNwc1Etc3hkVUVRV09jZVNwMWdB?oc=5",
-      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
-    },
-    {
-      "category": "disaster",
-      "title": "イノベーションで防災をリードする、日本の取り組み - World Economic Forum",
-      "publisher": "World Economic Forum",
-      "publisherUrl": "https://jp.weforum.org",
-      "publishedAt": "2026-10-22T02:36+00:00",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONVpQdGpkcEZ6VFQwOVRVTnVqTGkzV1RseFVhYnZXMmlDLVh1Nnd4alVocEZSNFIwTFZ2aFFlbUFwQmRQR3lEUFRnNXd0cnAzN0hqa3JXYVpyRkc3VDBzc2hJNF80WWRYLWZkczl3ei14NDJ3RjVKX0tSWFJkb2VJNFRndnVLY1FqM0pqdk1yTlNfa25JTVRpRzF5dnJOQWpD?oc=5",
-      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
-    },
-    {
-      "category": "disaster",
-      "title": "防災を『自分ごと』に。今考えたい防災と備え | SONAERU記事 | 環境経営の取り組み - パソナグループ",
-      "publisher": "パソナグループ",
-      "publisherUrl": "https://www.pasonagroup.co.jp",
-      "publishedAt": "2026-08-28T09:42+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZDgyWlIxbzNrQk9Yc1dWZkFCQmhjVlc4Rk0wc0pPX2dISXFSTWRFVFBMWDZwU214WUZNUWpZTVBjSnhsRTFOQVBvSGszX1c0MXFXVUZVRXFKNUtMbm4ydlhzcGNUelhEM0g4ci1pQ0Q5dEV3VVNTRWhWQjhoZ0lBM1EycmQ0Nk8w?oc=5",
-      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
-    },
-    {
-      "category": "disaster",
-      "title": "熊本地震に千葉豪雨…相次ぐ災害、対策の司令塔「防災庁」にできることは？ 縦割り行政は変えられる？ - 東京新聞",
-      "publisher": "東京新聞",
-      "publisherUrl": "https://www.tokyo-np.co.jp",
-      "publishedAt": "2026-08-15T07:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11UUp0dEoyeldVaUtOX2JCcDVsLWJRdlZtbGd3UTN0TzVUODUwSWE3clA1WWtoSmdzZWc5TkUxQWZYVUR5dGlySHo3ODdqTFpYMEhB?oc=5",
-      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
-    },
-    {
-      "category": "disaster",
-      "title": "『ゴゴスマ』「女性は肌を露出し過ぎない」が生む偏見。避難所での“性被害”対策に批判。TV局の回答は？／熊本地震 - ハフポスト",
-      "publisher": "ハフポスト",
-      "publisherUrl": "https://www.huffingtonpost.jp",
-      "publishedAt": "2026-08-10T07:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAxbTN3T0FpaUNVN1dCeEhxRUxkc3g0QkdrbVFFVXNzbDdxOXN5M29PVExxeVVpMlhkOUJGbkhpV3lhZFdodjRrQnJlWm1oRU93bVJIbnBKR3ZicU9WdV9RdHRvcUpQU2tMY09VUjJoMm5rRWtFbXRoQQ?oc=5",
-      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     }
   ],
-  "fetchWarnings": []
+  "fetchWarnings": [
+    "災害・防災: HTTPError"
+  ]
 }
