@@ -1,8 +1,53 @@
 {
-  "updatedAt": "2026-12-22T13:18+00:00",
+  "updatedAt": "2026-12-23T01:24+00:00",
   "timezone": "Asia/Tokyo",
   "sourceNote": "RSSの見出し・配信元・掲載日・リンクのみを表示。記事本文は転載していません。",
   "items": [
+    {
+      "category": "news",
+      "title": "高市首相動静 2026年12月22日",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-23T00:15+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96045",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "トランプ大統領とイスラエルのアイゼンコット首相が会談",
+      "publisher": "NHKニュース",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-22T23:49+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96019",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "けさも各地冷え込み 路面凍結による事故に注意を",
+      "publisher": "NHKニュース",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-22T21:58+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96034",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "来年度予算案の編成大詰め きょう閣僚折衝2日目",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-22T21:43+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96040",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "国会きょう会期末 定数削減法案採決なら可決・成立の公算大",
+      "publisher": "NHKニュース",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-22T21:22+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96036",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
     {
       "category": "news",
       "title": "あす国会会期末 衆院議員定数削減法案 参院で審議入り",
@@ -15,7 +60,7 @@
     {
       "category": "news",
       "title": "衆院定数削減法案 参院特別委で審議入り 与野党が論戦",
-      "publisher": "NHKニュース",
+      "publisher": "NHK政治",
       "publisherUrl": "",
       "publishedAt": "2026-12-22T11:36+00:00",
       "url": "https://news.web.nhk/newsweb/na/nd-20261222de95490",
@@ -67,66 +112,21 @@
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
-      "category": "news",
-      "title": "自民総裁選 党員投票18歳以上引き下げ方針 党政治制度改革本部",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-22T07:11+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261222de95698",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "高市首相 報道写真展を訪問しことし1年振り返る",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-22T03:17+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261222de95485",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "薬価改定 品目全体の48％引き下げ調整 物価高で一部引き上げも",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-22T01:25+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261222de95458",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "高市首相動静 2026年12月21日",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-22T00:06+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261222de95451",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "【速報】臨時国会最終盤の内閣支持率はどう変動した？防衛費増額や自衛官死亡事件の対応への評価は？2026年12月電話×ネット意識調査（選挙ドットコム） - Yahoo!ニュース",
-      "publisher": "Yahoo!ニュース",
-      "publisherUrl": "https://news.yahoo.co.jp",
-      "publishedAt": "2026-12-21T21:01+00:00",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00RmdPMGR2SXY4QWIzWlRwejAyTC1JVEFtOWNIbEQ1UW04LUVwY1FoZUpwdk00RXg3bk1acy03SkJOMzR5LUtwZGpLWnczR0I5LVk3SkpNc3pmRTZVOXotNnFnLUZPVGdpY0h3NnU2dTk0b0xzMi1nMnRBTGgxSmc?oc=5",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "disaster",
-      "title": "北海道・三陸沖後発地震注意情報に関する情報まとめ（情報の表示地域：宮崎県宮崎市） - Yahoo!ニュース",
-      "publisher": "Yahoo!ニュース",
-      "publisherUrl": "https://news.yahoo.co.jp",
-      "publishedAt": "2026-12-19T06:21+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wcTUzT3RyaTV2T1dDQXhWN2xIdVRJZ0lydW5EWDdQOVJ6TWo4cjlpeUc1Zk5BbnIyRGpjc1JlbEJWWDQ5eFZrUG0yQ3RtVmo4RWJncXV4MDA2UkRfVEE?oc=5",
-      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
-    },
-    {
       "category": "disaster",
       "title": "【後発地震注意情報】北海道～関東が対象、全182自治体の一覧と今やるべきことを防災士が解説（植松愛実） - エキスパート - Yahoo!ニュース",
       "publisher": "Yahoo!ニュース",
       "publisherUrl": "https://news.yahoo.co.jp",
       "publishedAt": "2026-12-18T22:02+00:00",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd05NaXVjdGp5ZUV5eXYta3p6Z2dSQlhabW90NTBlQVN2a2xmUG53Z1NVWGxDWjRfaV9wRl9HcWNtSm8wSGk0VmprMjhZcHZ2a0tNZzFCdHBqcURucU05U2gzTTh1My1tN1B0ZWVIeVRhYTM0TS01N3p4WHhESTRKbXlaYWd4VkR1?oc=5",
+      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
+    },
+    {
+      "category": "disaster",
+      "title": "北海道・三陸沖後発地震注意情報に関する情報まとめ - Yahoo!ニュース",
+      "publisher": "Yahoo!ニュース",
+      "publisherUrl": "https://news.yahoo.co.jp",
+      "publishedAt": "2026-12-18T15:19+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DcnVWWUJwbUlfV2g5bEZBRmNMZHFJUWs0SEdxSk12czVxYjFHZ01oX0prLWFEQ0thWDAtWWlyaU1lbkxlLThjRjJvdjMtd19n?oc=5",
       "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     },
     {
