@@ -1,24 +1,78 @@
 {
-  "updatedAt": "2026-12-24T01:22+00:00",
+  "updatedAt": "2026-12-24T13:17+00:00",
   "timezone": "Asia/Tokyo",
   "sourceNote": "RSSの見出し・配信元・掲載日・リンクのみを表示。記事本文は転載していません。",
   "items": [
     {
       "category": "news",
-      "title": "全国の競輪が中止 不正アクセスで個人情報漏えいか",
-      "publisher": "NHKニュース",
+      "title": "“総理大臣の国会出席限定を”自民 政治制度改革本部が提言",
+      "publisher": "NHK政治",
       "publisherUrl": "",
-      "publishedAt": "2026-12-24T00:58+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261224de96621",
+      "publishedAt": "2026-12-24T12:55+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261224de97195",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
       "category": "news",
-      "title": "京成電鉄脱線事故 押上駅出発してすぐのトンネル内で脱線か",
+      "title": "高市首相 来年度予算案“強い経済と財政持続可能性を両立”",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-24T12:35+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261224de96919",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "京成電鉄 押上線の脱線事故 “25日か26日中の運転再開目指す”",
       "publisher": "NHKニュース",
       "publisherUrl": "",
-      "publishedAt": "2026-12-23T23:59+00:00",
+      "publishedAt": "2026-12-24T12:07+00:00",
       "url": "https://news.web.nhk/newsweb/na/nd-20261224de96565",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "消費税減税と支援金“個人消費の伸び率を押し上げ”内閣府試算",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-24T10:12+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "海上保安能力強化に関する方針を策定 海保予算1.6倍に 政府",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-24T09:02+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261224de97011",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "高市首相 普天間基地返還期日の明確化へ 日米協議開始を伝達",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-24T08:39+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261224de96997",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "次期学習指導要領の答申を関文科相に提出 中央教育審議会",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-24T07:47+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261224de96945",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "高市首相 イラク首相と経済協力確認へ 9年ぶり首脳会談調整",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-24T07:11+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261224de96899",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
@@ -51,69 +105,84 @@
     {
       "category": "news",
       "title": "国会閉会 予算案決定へ 関文科相で“予算審議など懸念の声”",
-      "publisher": "NHKニュース",
+      "publisher": "NHK政治",
       "publisherUrl": "",
       "publishedAt": "2026-12-23T19:59+00:00",
       "url": "https://news.web.nhk/newsweb/na/nd-20261224de96576",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
-      "category": "news",
-      "title": "臨時国会閉会 消費税減税法・定数削減法など成立 閣僚追及も",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-23T14:20+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96498",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+      "category": "disaster",
+      "title": "北海道・三陸沖後発地震注意情報【宮城県全35市町村が対象】 - NHK",
+      "publisher": "NHK",
+      "publisherUrl": "https://www.nhk.or.jp",
+      "publishedAt": "2026-12-21T05:48+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZcE56VVhjS1NlSWl6dWRkTm5iaXNQT1hTdHZlX0hZTE85V29EaGtYS25xb2xiT0R1TEY4LWhFaEdlcF9RRVJXRVNEVzByR1Zad0xuVEVOX0Nac3dScUZCTF9BZnY?oc=5",
+      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     },
     {
-      "category": "news",
-      "title": "参院改革協議会 合区解消や1票格差 来年の通常国会中に結論を",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-23T14:02+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96534",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+      "category": "disaster",
+      "title": "【後発地震注意情報】北海道～関東が対象、全182自治体の一覧と今やるべきことを防災士が解説（植松愛実） - エキスパート - Yahoo!ニュース",
+      "publisher": "Yahoo!ニュース",
+      "publisherUrl": "https://news.yahoo.co.jp",
+      "publishedAt": "2026-12-18T22:02+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd05NaXVjdGp5ZUV5eXYta3p6Z2dSQlhabW90NTBlQVN2a2xmUG53Z1NVWGxDWjRfaV9wRl9HcWNtSm8wSGk0VmprMjhZcHZ2a0tNZzFCdHBqcURucU05U2gzTTh1My1tN1B0ZWVIeVRhYTM0TS01N3p4WHhESTRKbXlaYWd4VkR1?oc=5",
+      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     },
     {
-      "category": "news",
-      "title": "高市首相 陸自死亡事件「もう少し早く報告あればよかった」",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-23T13:05+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96529",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+      "category": "disaster",
+      "title": "北海道・三陸沖後発地震注意情報に関する情報まとめ - Yahoo!ニュース",
+      "publisher": "Yahoo!ニュース",
+      "publisherUrl": "https://news.yahoo.co.jp",
+      "publishedAt": "2026-12-18T15:19+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DcnVWWUJwbUlfV2g5bEZBRmNMZHFJUWs0SEdxSk12czVxYjFHZ01oX0prLWFEQ0thWDAtWWlyaU1lbkxlLThjRjJvdjMtd19n?oc=5",
+      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     },
     {
-      "category": "news",
-      "title": "ＡＩ生成選挙ポスター規制求める意見書可決 兵庫 尼崎市議会",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-23T12:49+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96484",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+      "category": "disaster",
+      "title": "細野大臣 全国民に「緊急要請」その内容は？食料・水・トイレの備え #エキスパートトピ（矢野きくの） - エキスパート - Yahoo!ニュース",
+      "publisher": "Yahoo!ニュース",
+      "publisherUrl": "https://news.yahoo.co.jp",
+      "publishedAt": "2026-10-27T07:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLVZDdXhJQjB2U081ZVJBOWFlN3ltYUdrSnplTHJpWlV1bm9nRmxoX2FGMU00NGhPTWhaYmtPN0JEOEREQmlrN1dRTXA3RFZSWE4xbGFjRWRiQ3FURmRnYWhsQW4yNW1HNS14MFlmR0NzUEtTWXM1eUpzZnBzQ0VrNDBaVXJlUkR3?oc=5",
+      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     },
     {
-      "category": "news",
-      "title": "2027年度予算案 総額151.7兆円で過去最大 税収の大幅増見込む",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-23T08:11+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96196",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+      "category": "disaster",
+      "title": "大地震の前触れ？ 北海道・三陸沖後発地震注意情報とは - 読売新聞",
+      "publisher": "読売新聞",
+      "publisherUrl": "https://www.yomiuri.co.jp",
+      "publishedAt": "2026-10-26T07:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IVHdlT0s4ajBzSFlyY2VvSGlKMmVJQjFGTHMxczJEVTdaaTJ3S0luUVgzMjBnc21kYWdNZ0pvYVhQVE1qcVdtR1pSb2hjMHNwc1Etc3hkVUVRV09jZVNwMWdB?oc=5",
+      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     },
     {
-      "category": "news",
-      "title": "村山元首相 中国 盧溝橋訪問 “正しい歴史認識に重要なこと”",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-23T06:31+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261222de95614",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+      "category": "disaster",
+      "title": "イノベーションで防災をリードする、日本の取り組み - World Economic Forum",
+      "publisher": "World Economic Forum",
+      "publisherUrl": "https://jp.weforum.org",
+      "publishedAt": "2026-10-22T02:36+00:00",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONVpQdGpkcEZ6VFQwOVRVTnVqTGkzV1RseFVhYnZXMmlDLVh1Nnd4alVocEZSNFIwTFZ2aFFlbUFwQmRQR3lEUFRnNXd0cnAzN0hqa3JXYVpyRkc3VDBzc2hJNF80WWRYLWZkczl3ei14NDJ3RjVKX0tSWFJkb2VJNFRndnVLY1FqM0pqdk1yTlNfa25JTVRpRzF5dnJOQWpD?oc=5",
+      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
+    },
+    {
+      "category": "disaster",
+      "title": "防災を『自分ごと』に。今考えたい防災と備え | SONAERU記事 | 環境経営の取り組み - パソナグループ",
+      "publisher": "パソナグループ",
+      "publisherUrl": "https://www.pasonagroup.co.jp",
+      "publishedAt": "2026-08-28T09:42+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZDgyWlIxbzNrQk9Yc1dWZkFCQmhjVlc4Rk0wc0pPX2dISXFSTWRFVFBMWDZwU214WUZNUWpZTVBjSnhsRTFOQVBvSGszX1c0MXFXVUZVRXFKNUtMbm4ydlhzcGNUelhEM0g4ci1pQ0Q5dEV3VVNTRWhWQjhoZ0lBM1EycmQ0Nk8w?oc=5",
+      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
+    },
+    {
+      "category": "disaster",
+      "title": "令和8年熊本地震から1か月 改めて確認したい地震への備えと避難時の行動 - au Webポータル",
+      "publisher": "au Webポータル",
+      "publisherUrl": "https://article.auone.jp",
+      "publishedAt": "2026-08-28T07:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HazdHV0UxVFZNQ3pOVWVaYlNzVUR5M2hRaGx0Ym4tUFR3OW9zV0ZEaGZMc29IU3NXUmlVcC1rRmdDMHNDRll0bEdUcE93dUFVSjNGc1dDU3NHREw2alFwb21NTlU3ZjBCNDVOSDJR?oc=5",
+      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     }
   ],
-  "fetchWarnings": [
-    "日本の重要ニュース: HTTPError",
-    "災害・防災: HTTPError"
-  ]
+  "fetchWarnings": []
 }
