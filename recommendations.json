@@ -1,8 +1,80 @@
 {
-  "updatedAt": "2026-12-23T13:18+00:00",
+  "updatedAt": "2026-12-24T01:22+00:00",
   "timezone": "Asia/Tokyo",
   "sourceNote": "RSSの見出し・配信元・掲載日・リンクのみを表示。記事本文は転載していません。",
   "items": [
+    {
+      "category": "news",
+      "title": "全国の競輪が中止 不正アクセスで個人情報漏えいか",
+      "publisher": "NHKニュース",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-24T00:58+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261224de96621",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "京成電鉄脱線事故 押上駅出発してすぐのトンネル内で脱線か",
+      "publisher": "NHKニュース",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-23T23:59+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261224de96565",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "高市首相動静 2026年12月23日",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-23T23:22+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261224de96609",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "フランス大統領選挙 1週間前倒しへ デモによる混乱懸念背景か",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-23T21:47+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261224de96598",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "来年度予算案固まる 一般会計は過去最大 税収も過去最高に",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-23T20:00+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "国会閉会 予算案決定へ 関文科相で“予算審議など懸念の声”",
+      "publisher": "NHKニュース",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-23T19:59+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261224de96576",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "臨時国会閉会 消費税減税法・定数削減法など成立 閣僚追及も",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-23T14:20+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96498",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "参院改革協議会 合区解消や1票格差 来年の通常国会中に結論を",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-23T14:02+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96534",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
     {
       "category": "news",
       "title": "高市首相 陸自死亡事件「もう少し早く報告あればよかった」",
@@ -23,15 +95,6 @@
     },
     {
       "category": "news",
-      "title": "臨時国会閉会 消費税減税法・定数削減法など成立 閣僚追及も",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-23T12:42+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96498",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
       "title": "2027年度予算案 総額151.7兆円で過去最大 税収の大幅増見込む",
       "publisher": "NHK政治",
       "publisherUrl": "",
@@ -47,72 +110,10 @@
       "publishedAt": "2026-12-23T06:31+00:00",
       "url": "https://news.web.nhk/newsweb/na/nd-20261222de95614",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "学校医などの公務災害補償改正法 参院文教委で可決",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-23T05:59+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96180",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "参院与野党6党 国会議員パーティーへの官僚出席自粛申し合わせ",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-23T03:56+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96176",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "高市首相動静 2026年12月22日",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-23T00:15+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96045",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "来年度予算案の編成大詰め きょう閣僚折衝2日目",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-22T21:43+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96040",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "国会きょう会期末 定数削減法案採決なら可決・成立の公算大",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-22T21:22+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96036",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "あす国会会期末 衆院議員定数削減法案 参院で審議入り",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-22T13:15+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261222de95971",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "衆院定数削減法案 参院特別委で審議入り 与野党が論戦",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-22T11:36+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261222de95490",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     }
   ],
   "fetchWarnings": [
+    "日本の重要ニュース: HTTPError",
     "災害・防災: HTTPError"
   ]
 }
