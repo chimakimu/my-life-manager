@@ -1,33 +1,105 @@
 {
-  "updatedAt": "2026-12-25T01:23+00:00",
+  "updatedAt": "2026-12-25T13:08+00:00",
   "timezone": "Asia/Tokyo",
   "sourceNote": "RSSの見出し・配信元・掲載日・リンクのみを表示。記事本文は転載していません。",
   "items": [
     {
       "category": "news",
-      "title": "税制改正大綱を閣議決定 税収格差是正やEV税制など",
+      "title": "【地震速報】熊本県人吉市で震度3 津波の心配なし",
       "publisher": "NHKニュース",
       "publisherUrl": "",
-      "publishedAt": "2026-12-25T00:55+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
+      "publishedAt": "2026-12-25T13:01+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97280",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
       "category": "news",
-      "title": "来年度予算案を閣議決定 総額151兆6587億円 過去最大",
+      "title": "来年度予算案 閣議決定 総額151兆6587億円 過去最大【詳しく】",
       "publisher": "NHKニュース",
       "publisherUrl": "",
-      "publishedAt": "2026-12-25T00:26+00:00",
+      "publishedAt": "2026-12-25T10:10+00:00",
       "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
       "category": "news",
-      "title": "東京23区 12月の消費者物価指数 前年同月比3.1％上昇",
-      "publisher": "NHKニュース",
+      "title": "新党「自由党」が正式発足 “政権と対じ 生活寄り添う政策を”",
+      "publisher": "NHK政治",
       "publisherUrl": "",
-      "publishedAt": "2026-12-24T23:54+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97285",
+      "publishedAt": "2026-12-25T10:07+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97738",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "税制改正大綱を閣議決定 税収格差是正やEV税制など",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-25T07:47+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "防衛費 来年度予算案 過去最大の12.7兆円 今年度より3.9兆円増",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-25T07:33+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "政府 内閣広報室関連経費に61億円計上 今年度予算の8倍超に",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-25T07:00+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97564",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "高市首相 関文科相“政策実現に期待し任命 説明に努めている”",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-25T06:05+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97489",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "イラク首相が来月訪日 9年ぶりの首脳会談へ",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-25T03:45+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97438",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "簗前農林水産大臣の陣営を公職選挙法違反疑いで検察が捜査",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-25T02:57+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97370",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "今年度の第2次補正予算案を閣議決定 総額14兆1055億円",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-25T01:55+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97315",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "選挙ドットコムちゃんねる、2026年11月末時点の出演回数を公表 - Dellows News",
+      "publisher": "Dellows News",
+      "publisherUrl": "https://news.dellows.jp",
+      "publishedAt": "2026-12-25T01:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5na3ZfbkU3OC16N3FVWnowWG9DZ0FrcV9BQkRrcjl4dW9ScWthc0w1R1FWcEdDcmZvS2d5dHdMV1picEwxWmo4?oc=5",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
@@ -40,15 +112,6 @@
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
-      "category": "news",
-      "title": "脱線事故で収益目的のアプリ誘導投稿が 陸自事件でも 注意を",
-      "publisher": "NHKニュース",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-24T21:41+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97260",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
       "category": "disaster",
       "title": "北海道・三陸沖後発地震注意情報に関する情報まとめ（情報の表示地域：福島県福島市） - Yahoo!ニュース",
       "publisher": "Yahoo!ニュース",
@@ -56,69 +119,6 @@
       "publishedAt": "2026-12-24T21:37+00:00",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IV2g2dnQ0NjJ1NDVaVFd0MEhrbTZvRTltVU5DbWd3ekNhbEpKZXRqZ0JkUElHcHpHcmstYzlrMGh5Nm13SkVtZG1tSWd2MDJmSG5lMVBOb1E1QmRLWUE?oc=5",
       "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
-    },
-    {
-      "category": "news",
-      "title": "関文科相めぐり 国会閉会後も与野党から発言相次ぐ",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-24T20:10+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97244",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "来年度予算案きょう閣議決定へ 一般会計は151.7兆円程度",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-24T19:58+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "海上保安能力強化に関する方針を策定 海保予算1.6倍に 政府",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-24T13:35+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261224de97011",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "“総理大臣の国会出席限定を”自民 政治制度改革本部が提言",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-24T12:55+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261224de97195",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "高市首相 来年度予算案“強い経済と財政持続可能性を両立”",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-24T12:35+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261224de96919",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "消費税減税と支援金“個人消費の伸び率を押し上げ”内閣府試算",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-24T10:12+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261224de97130",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "高市首相 普天間基地返還期日の明確化へ 日米協議開始を伝達",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-24T08:39+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261224de96997",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
       "category": "disaster",
@@ -176,11 +176,11 @@
     },
     {
       "category": "disaster",
-      "title": "令和8年熊本地震から1か月 改めて確認したい地震への備えと避難時の行動 - au Webポータル",
-      "publisher": "au Webポータル",
-      "publisherUrl": "https://article.auone.jp",
-      "publishedAt": "2026-08-28T07:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HazdHV0UxVFZNQ3pOVWVaYlNzVUR5M2hRaGx0Ym4tUFR3OW9zV0ZEaGZMc29IU3NXUmlVcC1rRmdDMHNDRll0bEdUcE93dUFVSjNGc1dDU3NHREw2alFwb21NTlU3ZjBCNDVOSDJR?oc=5",
+      "title": "熊本地震に千葉豪雨…相次ぐ災害、対策の司令塔「防災庁」にできることは？ 縦割り行政は変えられる？ - 東京新聞",
+      "publisher": "東京新聞",
+      "publisherUrl": "https://www.tokyo-np.co.jp",
+      "publishedAt": "2026-08-15T07:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11UUp0dEoyeldVaUtOX2JCcDVsLWJRdlZtbGd3UTN0TzVUODUwSWE3clA1WWtoSmdzZWc5TkUxQWZYVUR5dGlySHo3ODdqTFpYMEhB?oc=5",
       "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     }
   ],
