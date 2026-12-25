@@ -1,8 +1,89 @@
 {
-  "updatedAt": "2026-12-24T13:17+00:00",
+  "updatedAt": "2026-12-25T01:23+00:00",
   "timezone": "Asia/Tokyo",
   "sourceNote": "RSSの見出し・配信元・掲載日・リンクのみを表示。記事本文は転載していません。",
   "items": [
+    {
+      "category": "news",
+      "title": "税制改正大綱を閣議決定 税収格差是正やEV税制など",
+      "publisher": "NHKニュース",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-25T00:55+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "来年度予算案を閣議決定 総額151兆6587億円 過去最大",
+      "publisher": "NHKニュース",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-25T00:26+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "東京23区 12月の消費者物価指数 前年同月比3.1％上昇",
+      "publisher": "NHKニュース",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-24T23:54+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97285",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "高市首相動静 2026年12月24日",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-24T23:30+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97279",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "脱線事故で収益目的のアプリ誘導投稿が 陸自事件でも 注意を",
+      "publisher": "NHKニュース",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-24T21:41+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97260",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "disaster",
+      "title": "北海道・三陸沖後発地震注意情報に関する情報まとめ（情報の表示地域：福島県福島市） - Yahoo!ニュース",
+      "publisher": "Yahoo!ニュース",
+      "publisherUrl": "https://news.yahoo.co.jp",
+      "publishedAt": "2026-12-24T21:37+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IV2g2dnQ0NjJ1NDVaVFd0MEhrbTZvRTltVU5DbWd3ekNhbEpKZXRqZ0JkUElHcHpHcmstYzlrMGh5Nm13SkVtZG1tSWd2MDJmSG5lMVBOb1E1QmRLWUE?oc=5",
+      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
+    },
+    {
+      "category": "news",
+      "title": "関文科相めぐり 国会閉会後も与野党から発言相次ぐ",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-24T20:10+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97244",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "来年度予算案きょう閣議決定へ 一般会計は151.7兆円程度",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-24T19:58+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "海上保安能力強化に関する方針を策定 海保予算1.6倍に 政府",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-24T13:35+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261224de97011",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
     {
       "category": "news",
       "title": "“総理大臣の国会出席限定を”自民 政治制度改革本部が提言",
@@ -23,15 +104,6 @@
     },
     {
       "category": "news",
-      "title": "京成電鉄 押上線の脱線事故 “25日か26日中の運転再開目指す”",
-      "publisher": "NHKニュース",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-24T12:07+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261224de96565",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
       "title": "消費税減税と支援金“個人消費の伸び率を押し上げ”内閣府試算",
       "publisher": "NHK政治",
       "publisherUrl": "",
@@ -41,74 +113,11 @@
     },
     {
       "category": "news",
-      "title": "海上保安能力強化に関する方針を策定 海保予算1.6倍に 政府",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-24T09:02+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261224de97011",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
       "title": "高市首相 普天間基地返還期日の明確化へ 日米協議開始を伝達",
       "publisher": "NHK政治",
       "publisherUrl": "",
       "publishedAt": "2026-12-24T08:39+00:00",
       "url": "https://news.web.nhk/newsweb/na/nd-20261224de96997",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "次期学習指導要領の答申を関文科相に提出 中央教育審議会",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-24T07:47+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261224de96945",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "高市首相 イラク首相と経済協力確認へ 9年ぶり首脳会談調整",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-24T07:11+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261224de96899",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "高市首相動静 2026年12月23日",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-23T23:22+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261224de96609",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "フランス大統領選挙 1週間前倒しへ デモによる混乱懸念背景か",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-23T21:47+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261224de96598",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "来年度予算案固まる 一般会計は過去最大 税収も過去最高に",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-23T20:00+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "国会閉会 予算案決定へ 関文科相で“予算審議など懸念の声”",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-23T19:59+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261224de96576",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
@@ -127,15 +136,6 @@
       "publisherUrl": "https://news.yahoo.co.jp",
       "publishedAt": "2026-12-18T22:02+00:00",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd05NaXVjdGp5ZUV5eXYta3p6Z2dSQlhabW90NTBlQVN2a2xmUG53Z1NVWGxDWjRfaV9wRl9HcWNtSm8wSGk0VmprMjhZcHZ2a0tNZzFCdHBqcURucU05U2gzTTh1My1tN1B0ZWVIeVRhYTM0TS01N3p4WHhESTRKbXlaYWd4VkR1?oc=5",
-      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
-    },
-    {
-      "category": "disaster",
-      "title": "北海道・三陸沖後発地震注意情報に関する情報まとめ - Yahoo!ニュース",
-      "publisher": "Yahoo!ニュース",
-      "publisherUrl": "https://news.yahoo.co.jp",
-      "publishedAt": "2026-12-18T15:19+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DcnVWWUJwbUlfV2g5bEZBRmNMZHFJUWs0SEdxSk12czVxYjFHZ01oX0prLWFEQ0thWDAtWWlyaU1lbkxlLThjRjJvdjMtd19n?oc=5",
       "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     },
     {
