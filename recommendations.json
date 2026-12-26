@@ -1,21 +1,66 @@
 {
-  "updatedAt": "2026-12-25T13:08+00:00",
+  "updatedAt": "2026-12-26T01:19+00:00",
   "timezone": "Asia/Tokyo",
   "sourceNote": "RSSの見出し・配信元・掲載日・リンクのみを表示。記事本文は転載していません。",
   "items": [
     {
       "category": "news",
-      "title": "【地震速報】熊本県人吉市で震度3 津波の心配なし",
+      "title": "来年度予算案 与党“年度内成立目指す”野党“内容精査を”",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-25T20:33+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "来年度予算案決定 成長実現できるか実効性が焦点に",
       "publisher": "NHKニュース",
       "publisherUrl": "",
-      "publishedAt": "2026-12-25T13:01+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97280",
+      "publishedAt": "2026-12-25T20:07+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "高市首相 大の里と面会“けが乗り越えファンの心つかんだ”",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-25T15:50+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97917",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "高市首相 政府システムの次世代暗号技術移行で工程表を指示",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-25T13:55+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97885",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "高市首相 関文科相“政策実現に期待し任命 説明に努めている”",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-25T13:28+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97489",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "2027年度予算案 閣議決定 151兆円超 過去最大 物価高に政治は",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-25T13:19+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
       "category": "news",
       "title": "来年度予算案 閣議決定 総額151兆6587億円 過去最大【詳しく】",
-      "publisher": "NHKニュース",
+      "publisher": "NHK政治",
       "publisherUrl": "",
       "publishedAt": "2026-12-25T10:10+00:00",
       "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
@@ -59,56 +104,11 @@
     },
     {
       "category": "news",
-      "title": "高市首相 関文科相“政策実現に期待し任命 説明に努めている”",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-25T06:05+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97489",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
       "title": "イラク首相が来月訪日 9年ぶりの首脳会談へ",
       "publisher": "NHK政治",
       "publisherUrl": "",
       "publishedAt": "2026-12-25T03:45+00:00",
       "url": "https://news.web.nhk/newsweb/na/nd-20261225de97438",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "簗前農林水産大臣の陣営を公職選挙法違反疑いで検察が捜査",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-25T02:57+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97370",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "今年度の第2次補正予算案を閣議決定 総額14兆1055億円",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-25T01:55+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97315",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "選挙ドットコムちゃんねる、2026年11月末時点の出演回数を公表 - Dellows News",
-      "publisher": "Dellows News",
-      "publisherUrl": "https://news.dellows.jp",
-      "publishedAt": "2026-12-25T01:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5na3ZfbkU3OC16N3FVWnowWG9DZ0FrcV9BQkRrcjl4dW9ScWthc0w1R1FWcEdDcmZvS2d5dHdMV1picEwxWmo4?oc=5",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "高市首相動静 2026年12月24日",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-24T23:30+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97279",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
