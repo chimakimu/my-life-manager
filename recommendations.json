@@ -1,24 +1,15 @@
 {
-  "updatedAt": "2026-12-26T13:03+00:00",
+  "updatedAt": "2026-12-27T01:19+00:00",
   "timezone": "Asia/Tokyo",
   "sourceNote": "RSSの見出し・配信元・掲載日・リンクのみを表示。記事本文は転載していません。",
   "items": [
     {
       "category": "news",
-      "title": "能登半島地震 被災した介護施設の死亡率 地震直後2倍に",
+      "title": "石川 能登 観光客地震前の6割 和倉温泉が温泉街の魅力向上模索",
       "publisher": "NHKニュース",
       "publisherUrl": "",
-      "publishedAt": "2026-12-26T09:10+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261226de98038",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "脱線事故の京成電鉄押上線 3日ぶり 全線運転再開",
-      "publisher": "NHKニュース",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-26T06:29+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261226de98011",
+      "publishedAt": "2026-12-26T23:13+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98371",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
@@ -112,6 +103,15 @@
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
+      "category": "news",
+      "title": "税制改正大綱を閣議決定 税収格差是正やEV税制など",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-25T07:47+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
       "category": "disaster",
       "title": "北海道・三陸沖後発地震注意情報に関する情報まとめ（情報の表示地域：福島県福島市） - Yahoo!ニュース",
       "publisher": "Yahoo!ニュース",
@@ -136,6 +136,15 @@
       "publisherUrl": "https://news.yahoo.co.jp",
       "publishedAt": "2026-12-18T22:02+00:00",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd05NaXVjdGp5ZUV5eXYta3p6Z2dSQlhabW90NTBlQVN2a2xmUG53Z1NVWGxDWjRfaV9wRl9HcWNtSm8wSGk0VmprMjhZcHZ2a0tNZzFCdHBqcURucU05U2gzTTh1My1tN1B0ZWVIeVRhYTM0TS01N3p4WHhESTRKbXlaYWd4VkR1?oc=5",
+      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
+    },
+    {
+      "category": "disaster",
+      "title": "防災庁発足で「最低3日分の備蓄」を緊急要請!政府は大地震を予知している?細野豪志防災大臣が真意を説明 国民の自助と避難所の環境改善 国が担う新たな役割とは? - #アベプラ【平日よる9時~生放送】 - 企画 (ニュース) | 無料動画・見逃し配信を見るなら - ABEMA",
+      "publisher": "ABEMA",
+      "publisherUrl": "https://abema.tv",
+      "publishedAt": "2026-11-02T08:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MM3FKZUNqYW53SDRvNEJxTUU3NUtuWUlhQWFLc3NIbF9rWEV0UlQ4Z3hlZkJsaUVfSkNYeFNXeEVHVHJXUVRxSVhYbFd5dVc4c0RvY2h4aFU2Zw?oc=5",
       "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     },
     {
@@ -172,15 +181,6 @@
       "publisherUrl": "https://dime.jp",
       "publishedAt": "2026-09-03T07:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE43STI1bDN2c1cyV2F5NnJwRHhiekkycllKNkh5WFRuMGpZUEd1bGRIZEFKa21vY1U1U3JWa0RGcU0ySHg2?oc=5",
-      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
-    },
-    {
-      "category": "disaster",
-      "title": "防災を『自分ごと』に。今考えたい防災と備え | SONAERU記事 | 環境経営の取り組み - パソナグループ",
-      "publisher": "パソナグループ",
-      "publisherUrl": "https://www.pasonagroup.co.jp",
-      "publishedAt": "2026-08-28T09:42+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZDgyWlIxbzNrQk9Yc1dWZkFCQmhjVlc4Rk0wc0pPX2dISXFSTWRFVFBMWDZwU214WUZNUWpZTVBjSnhsRTFOQVBvSGszX1c0MXFXVUZVRXFKNUtMbm4ydlhzcGNUelhEM0g4ci1pQ0Q5dEV3VVNTRWhWQjhoZ0lBM1EycmQ0Nk8w?oc=5",
       "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     }
   ],
