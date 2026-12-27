@@ -1,24 +1,15 @@
 {
-  "updatedAt": "2026-12-27T01:19+00:00",
+  "updatedAt": "2026-12-27T13:06+00:00",
   "timezone": "Asia/Tokyo",
   "sourceNote": "RSSの見出し・配信元・掲載日・リンクのみを表示。記事本文は転載していません。",
   "items": [
     {
       "category": "news",
-      "title": "石川 能登 観光客地震前の6割 和倉温泉が温泉街の魅力向上模索",
+      "title": "【速報】宮崎県知事選挙 出口調査の結果は",
       "publisher": "NHKニュース",
       "publisherUrl": "",
-      "publishedAt": "2026-12-26T23:13+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98371",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "今こそ規制緩和が重要！片岡剛士氏が語るデフレ脱却後の成長戦略 - 選挙ドットコム",
-      "publisher": "選挙ドットコム",
-      "publisherUrl": "https://go2senkyo.com",
-      "publishedAt": "2026-12-26T04:04+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4Zm12ekhubU9Ib25iV25mczJ6cXpURzZkYnJTZlI2Vm9Md2RHNGRtUHdxWjVzcnRuUTVJWk9xamwteDB1VzlSRUhDSjgwQnZPYXQyeDBPOEZNNlBraGhkMWVRRQ?oc=5",
+      "publishedAt": "2026-12-27T11:46+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98490",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
@@ -112,6 +103,15 @@
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
+      "category": "news",
+      "title": "防衛費 来年度予算案 過去最大の12.7兆円 今年度より3.9兆円増",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-25T07:33+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
       "category": "disaster",
       "title": "北海道・三陸沖後発地震注意情報に関する情報まとめ（情報の表示地域：福島県福島市） - Yahoo!ニュース",
       "publisher": "Yahoo!ニュース",
@@ -176,11 +176,11 @@
     },
     {
       "category": "disaster",
-      "title": "災害時の情報収集ツール「Yahoo!防災速報」はニュースアプリとしても優秀なアプリだった！ - @DIME アットダイム",
-      "publisher": "@DIME アットダイム",
-      "publisherUrl": "https://dime.jp",
-      "publishedAt": "2026-09-03T07:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE43STI1bDN2c1cyV2F5NnJwRHhiekkycllKNkh5WFRuMGpZUEd1bGRIZEFKa21vY1U1U3JWa0RGcU0ySHg2?oc=5",
+      "title": "防災を『自分ごと』に。今考えたい防災と備え | SONAERU記事 | 環境経営の取り組み - パソナグループ",
+      "publisher": "パソナグループ",
+      "publisherUrl": "https://www.pasonagroup.co.jp",
+      "publishedAt": "2026-08-28T09:42+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZDgyWlIxbzNrQk9Yc1dWZkFCQmhjVlc4Rk0wc0pPX2dISXFSTWRFVFBMWDZwU214WUZNUWpZTVBjSnhsRTFOQVBvSGszX1c0MXFXVUZVRXFKNUtMbm4ydlhzcGNUelhEM0g4ci1pQ0Q5dEV3VVNTRWhWQjhoZ0lBM1EycmQ0Nk8w?oc=5",
       "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     }
   ],
