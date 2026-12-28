@@ -1,15 +1,33 @@
 {
-  "updatedAt": "2026-12-28T01:28+00:00",
+  "updatedAt": "2026-12-28T13:23+00:00",
   "timezone": "Asia/Tokyo",
   "sourceNote": "RSSの見出し・配信元・掲載日・リンクのみを表示。記事本文は転載していません。",
   "items": [
     {
       "category": "news",
-      "title": "【速報】関文科相 高市首相に辞表提出",
+      "title": "高市首相 イスラエル首相と電話会談“早期沈静化へ議論を”",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-28T13:22+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261228de99118",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "関文科相が辞任 改造内閣で2人目 後任は高階恵美子氏",
       "publisher": "NHKニュース",
       "publisherUrl": "",
-      "publishedAt": "2026-12-28T01:22+00:00",
+      "publishedAt": "2026-12-28T11:10+00:00",
       "url": "https://news.web.nhk/newsweb/na/nd-20261228de98720",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "高市首相 自民参院会長と会談 通常国会も野党などと丁寧に協議",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-28T10:17+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261228de99071",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
@@ -19,24 +37,6 @@
       "publisherUrl": "",
       "publishedAt": "2026-12-27T23:46+00:00",
       "url": "https://news.web.nhk/newsweb/na/nd-20261228de98734",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "熊本地震発生から5か月 住まい確保できず年を越す被災者も",
-      "publisher": "NHKニュース",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-27T20:05+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98686",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "スキーキャンプで3歳児死亡 横浜の幼児教育施設が保護者説明会",
-      "publisher": "NHKニュース",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-27T16:35+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261228de98715",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
@@ -122,6 +122,15 @@
     },
     {
       "category": "disaster",
+      "title": "地震アニメ名作ランキング2026！『東京マグニチュード8.0』など作の配信サイトから子供向け防災教材まで徹底比較 - abvmucet25.co.in",
+      "publisher": "abvmucet25.co.in",
+      "publisherUrl": "https://abvmucet25.co.in",
+      "publishedAt": "2026-12-22T02:18+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWR3VmUTdQQzUxNk1lbk9xTDdNdWxtVDdsc0ZoR3gxWVRlVGxOd2lXQzEwUVZMdzVJT3NSN2FuOFZIYkNmd3pSbE10c3BMbmRYVWtNSk9MaXR1VnFjejJYam5JekJBcjRBVkE?oc=5",
+      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
+    },
+    {
+      "category": "disaster",
       "title": "北海道・三陸沖後発地震注意情報【宮城県全35市町村が対象】 - NHK",
       "publisher": "NHK",
       "publisherUrl": "https://www.nhk.or.jp",
@@ -172,15 +181,6 @@
       "publisherUrl": "https://jp.weforum.org",
       "publishedAt": "2026-10-22T02:36+00:00",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONVpQdGpkcEZ6VFQwOVRVTnVqTGkzV1RseFVhYnZXMmlDLVh1Nnd4alVocEZSNFIwTFZ2aFFlbUFwQmRQR3lEUFRnNXd0cnAzN0hqa3JXYVpyRkc3VDBzc2hJNF80WWRYLWZkczl3ei14NDJ3RjVKX0tSWFJkb2VJNFRndnVLY1FqM0pqdk1yTlNfa25JTVRpRzF5dnJOQWpD?oc=5",
-      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
-    },
-    {
-      "category": "disaster",
-      "title": "防災を『自分ごと』に。今考えたい防災と備え | SONAERU記事 | 環境経営の取り組み - パソナグループ",
-      "publisher": "パソナグループ",
-      "publisherUrl": "https://www.pasonagroup.co.jp",
-      "publishedAt": "2026-08-28T09:42+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZDgyWlIxbzNrQk9Yc1dWZkFCQmhjVlc4Rk0wc0pPX2dISXFSTWRFVFBMWDZwU214WUZNUWpZTVBjSnhsRTFOQVBvSGszX1c0MXFXVUZVRXFKNUtMbm4ydlhzcGNUelhEM0g4ci1pQ0Q5dEV3VVNTRWhWQjhoZ0lBM1EycmQ0Nk8w?oc=5",
       "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     }
   ],
