@@ -1,15 +1,60 @@
 {
-  "updatedAt": "2026-12-27T13:06+00:00",
+  "updatedAt": "2026-12-28T01:28+00:00",
   "timezone": "Asia/Tokyo",
   "sourceNote": "RSSの見出し・配信元・掲載日・リンクのみを表示。記事本文は転載していません。",
   "items": [
     {
       "category": "news",
-      "title": "【速報】宮崎県知事選挙 出口調査の結果は",
+      "title": "【速報】関文科相 高市首相に辞表提出",
       "publisher": "NHKニュース",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-28T01:22+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261228de98720",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "高市首相動静 2026年12月25日～27日",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-27T23:46+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261228de98734",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "熊本地震発生から5か月 住まい確保できず年を越す被災者も",
+      "publisher": "NHKニュース",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-27T20:05+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98686",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "スキーキャンプで3歳児死亡 横浜の幼児教育施設が保護者説明会",
+      "publisher": "NHKニュース",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-27T16:35+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261228de98715",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "宮崎県知事選挙 2026 出口調査の結果は",
+      "publisher": "NHK政治",
       "publisherUrl": "",
       "publishedAt": "2026-12-27T11:46+00:00",
       "url": "https://news.web.nhk/newsweb/na/nd-20261227de98490",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "今こそ規制緩和が重要！片岡剛士氏が語るデフレ脱却後の成長戦略 - 選挙ドットコム",
+      "publisher": "選挙ドットコム",
+      "publisherUrl": "https://go2senkyo.com",
+      "publishedAt": "2026-12-26T04:04+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4Zm12ekhubU9Ib25iV25mczJ6cXpURzZkYnJTZlI2Vm9Md2RHNGRtUHdxWjVzcnRuUTVJWk9xamwteDB1VzlSRUhDSjgwQnZPYXQyeDBPOEZNNlBraGhkMWVRRQ?oc=5",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
@@ -67,51 +112,6 @@
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
-      "category": "news",
-      "title": "2027年度予算案 閣議決定 151兆円超 過去最大 物価高に政治は",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-25T13:19+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97878",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "来年度予算案 閣議決定 総額151兆6587億円 過去最大【詳しく】",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-25T10:10+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "新党「自由党」が正式発足 “政権と対じ 生活寄り添う政策を”",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-25T10:07+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97738",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "税制改正大綱を閣議決定 税収格差是正やEV税制など",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-25T07:47+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "防衛費 来年度予算案 過去最大の12.7兆円 今年度より3.9兆円増",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-25T07:33+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97581",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
       "category": "disaster",
       "title": "北海道・三陸沖後発地震注意情報に関する情報まとめ（情報の表示地域：福島県福島市） - Yahoo!ニュース",
       "publisher": "Yahoo!ニュース",
@@ -134,7 +134,7 @@
       "title": "【後発地震注意情報】北海道～関東が対象、全182自治体の一覧と今やるべきことを防災士が解説（植松愛実） - エキスパート - Yahoo!ニュース",
       "publisher": "Yahoo!ニュース",
       "publisherUrl": "https://news.yahoo.co.jp",
-      "publishedAt": "2026-12-18T22:02+00:00",
+      "publishedAt": "2026-12-19T08:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd05NaXVjdGp5ZUV5eXYta3p6Z2dSQlhabW90NTBlQVN2a2xmUG53Z1NVWGxDWjRfaV9wRl9HcWNtSm8wSGk0VmprMjhZcHZ2a0tNZzFCdHBqcURucU05U2gzTTh1My1tN1B0ZWVIeVRhYTM0TS01N3p4WHhESTRKbXlaYWd4VkR1?oc=5",
       "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     },
