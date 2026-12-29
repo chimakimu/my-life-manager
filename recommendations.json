@@ -1,15 +1,24 @@
 {
-  "updatedAt": "2026-12-29T02:04+00:00",
+  "updatedAt": "2026-12-29T13:17+00:00",
   "timezone": "Asia/Tokyo",
   "sourceNote": "RSSの見出し・配信元・掲載日・リンクのみを表示。記事本文は転載していません。",
   "items": [
     {
       "category": "news",
-      "title": "【速報】JR予讃線 列車と車が衝突の事故 けが人の情報確認中",
+      "title": "来年3月までの食品値上げ 品目数約3倍 消費税減税前に前倒しか",
       "publisher": "NHKニュース",
       "publisherUrl": "",
-      "publishedAt": "2026-12-29T01:44+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261229de99179",
+      "publishedAt": "2026-12-29T10:37+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261229de99183",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "選挙中のSNS偽情報対策 指針施行へ 専門家“実効性確保を”",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-29T07:19+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261229de99248",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
@@ -103,15 +112,6 @@
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
-      "category": "news",
-      "title": "高市首相 政府システムの次世代暗号技術移行で工程表を指示",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-25T13:55+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97885",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
       "category": "disaster",
       "title": "北海道・三陸沖後発地震注意情報に関する情報まとめ（情報の表示地域：福島県福島市） - Yahoo!ニュース",
       "publisher": "Yahoo!ニュース",
@@ -127,15 +127,6 @@
       "publisherUrl": "https://abvmucet25.co.in",
       "publishedAt": "2026-12-22T02:18+00:00",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWR3VmUTdQQzUxNk1lbk9xTDdNdWxtVDdsc0ZoR3gxWVRlVGxOd2lXQzEwUVZMdzVJT3NSN2FuOFZIYkNmd3pSbE10c3BMbmRYVWtNSk9MaXR1VnFjejJYam5JekJBcjRBVkE?oc=5",
-      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
-    },
-    {
-      "category": "disaster",
-      "title": "北海道・三陸沖後発地震注意情報【宮城県全35市町村が対象】 - NHK",
-      "publisher": "NHK",
-      "publisherUrl": "https://www.nhk.or.jp",
-      "publishedAt": "2026-12-21T05:48+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZcE56VVhjS1NlSWl6dWRkTm5iaXNQT1hTdHZlX0hZTE85V29EaGtYS25xb2xiT0R1TEY4LWhFaEdlcF9RRVJXRVNEVzByR1Zad0xuVEVOX0Nac3dScUZCTF9BZnY?oc=5",
       "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     },
     {
@@ -181,6 +172,15 @@
       "publisherUrl": "https://jp.weforum.org",
       "publishedAt": "2026-10-22T02:36+00:00",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONVpQdGpkcEZ6VFQwOVRVTnVqTGkzV1RseFVhYnZXMmlDLVh1Nnd4alVocEZSNFIwTFZ2aFFlbUFwQmRQR3lEUFRnNXd0cnAzN0hqa3JXYVpyRkc3VDBzc2hJNF80WWRYLWZkczl3ei14NDJ3RjVKX0tSWFJkb2VJNFRndnVLY1FqM0pqdk1yTlNfa25JTVRpRzF5dnJOQWpD?oc=5",
+      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
+    },
+    {
+      "category": "disaster",
+      "title": "災害時の情報収集ツール「Yahoo!防災速報」はニュースアプリとしても優秀なアプリだった！ - @DIME アットダイム",
+      "publisher": "@DIME アットダイム",
+      "publisherUrl": "https://dime.jp",
+      "publishedAt": "2026-09-03T07:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE43STI1bDN2c1cyV2F5NnJwRHhiekkycllKNkh5WFRuMGpZUEd1bGRIZEFKa21vY1U1U3JWa0RGcU0ySHg2?oc=5",
       "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     }
   ],
