@@ -1,8 +1,17 @@
 {
-  "updatedAt": "2026-12-28T13:23+00:00",
+  "updatedAt": "2026-12-29T02:04+00:00",
   "timezone": "Asia/Tokyo",
   "sourceNote": "RSSの見出し・配信元・掲載日・リンクのみを表示。記事本文は転載していません。",
   "items": [
+    {
+      "category": "news",
+      "title": "【速報】JR予讃線 列車と車が衝突の事故 けが人の情報確認中",
+      "publisher": "NHKニュース",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-29T01:44+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261229de99179",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
     {
       "category": "news",
       "title": "高市首相 イスラエル首相と電話会談“早期沈静化へ議論を”",
@@ -15,7 +24,7 @@
     {
       "category": "news",
       "title": "関文科相が辞任 改造内閣で2人目 後任は高階恵美子氏",
-      "publisher": "NHKニュース",
+      "publisher": "NHK政治",
       "publisherUrl": "",
       "publishedAt": "2026-12-28T11:10+00:00",
       "url": "https://news.web.nhk/newsweb/na/nd-20261228de98720",
@@ -100,15 +109,6 @@
       "publisherUrl": "",
       "publishedAt": "2026-12-25T13:55+00:00",
       "url": "https://news.web.nhk/newsweb/na/nd-20261225de97885",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "高市首相 関文科相“政策実現に期待し任命 説明に努めている”",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-25T13:28+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97489",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
