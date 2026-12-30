@@ -1,15 +1,24 @@
 {
-  "updatedAt": "2026-12-29T13:17+00:00",
+  "updatedAt": "2026-12-30T01:20+00:00",
   "timezone": "Asia/Tokyo",
   "sourceNote": "RSSの見出し・配信元・掲載日・リンクのみを表示。記事本文は転載していません。",
   "items": [
     {
       "category": "news",
-      "title": "来年3月までの食品値上げ 品目数約3倍 消費税減税前に前倒しか",
+      "title": "「ロシアがNATOの結束を乱そうとしている」 ポーランド首相",
       "publisher": "NHKニュース",
       "publisherUrl": "",
-      "publishedAt": "2026-12-29T10:37+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261229de99183",
+      "publishedAt": "2026-12-30T00:42+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261230de99386",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "この１年・国内 原油高や災害 不安深まる - 山陽新聞",
+      "publisher": "山陽新聞",
+      "publisherUrl": "https://www.sanyonews.jp",
+      "publishedAt": "2026-12-29T23:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpd3RpMy1FTHBqYmR2LUpyVXRRbFdGTkJqRXFjc2lXajJLTS1zWWVNV0hrRDlkeUlPUHBZUEp3bTNKRW52VTZkcElxQkJoQ2dFQnc?oc=5",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
@@ -103,13 +112,13 @@
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
-      "category": "news",
-      "title": "高市首相 大の里と面会“けが乗り越えファンの心つかんだ”",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-25T15:50+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97917",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+      "category": "disaster",
+      "title": "北海道・三陸沖後発地震注意情報について - 仙台市公式ホームページ",
+      "publisher": "仙台市公式ホームページ",
+      "publisherUrl": "https://www.city.sendai.jp",
+      "publishedAt": "2026-12-25T08:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdGFNMTlLd0RCQWdYcmhZbDYwdzhXanhqY2UydHJsM2JZeGN3VmVsQ3A1TFBTNnpjN2VEcEVVOXh6S2RQVzd2SjZTWFdsUmFWV09UeUQyWER1NVpxZlE5TEpuOHp3THhzdlhaS2VpeWp3eWl3SzcybGlRZHdLVzltNmlXNVZPQnM0aVE4Yk9sRQ?oc=5",
+      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     },
     {
       "category": "disaster",
@@ -172,15 +181,6 @@
       "publisherUrl": "https://jp.weforum.org",
       "publishedAt": "2026-10-22T02:36+00:00",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONVpQdGpkcEZ6VFQwOVRVTnVqTGkzV1RseFVhYnZXMmlDLVh1Nnd4alVocEZSNFIwTFZ2aFFlbUFwQmRQR3lEUFRnNXd0cnAzN0hqa3JXYVpyRkc3VDBzc2hJNF80WWRYLWZkczl3ei14NDJ3RjVKX0tSWFJkb2VJNFRndnVLY1FqM0pqdk1yTlNfa25JTVRpRzF5dnJOQWpD?oc=5",
-      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
-    },
-    {
-      "category": "disaster",
-      "title": "災害時の情報収集ツール「Yahoo!防災速報」はニュースアプリとしても優秀なアプリだった！ - @DIME アットダイム",
-      "publisher": "@DIME アットダイム",
-      "publisherUrl": "https://dime.jp",
-      "publishedAt": "2026-09-03T07:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE43STI1bDN2c1cyV2F5NnJwRHhiekkycllKNkh5WFRuMGpZUEd1bGRIZEFKa21vY1U1U3JWa0RGcU0ySHg2?oc=5",
       "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     }
   ],
