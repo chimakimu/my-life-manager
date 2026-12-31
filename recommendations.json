@@ -1,15 +1,24 @@
 {
-  "updatedAt": "2026-12-31T01:17+00:00",
+  "updatedAt": "2026-12-31T13:12+00:00",
   "timezone": "Asia/Tokyo",
   "sourceNote": "RSSの見出し・配信元・掲載日・リンクのみを表示。記事本文は転載していません。",
   "items": [
     {
       "category": "news",
-      "title": "新潟市 車3台関係する事故で4歳女児含む3人死亡",
+      "title": "“トランプ大統領がイランへの大規模攻撃再開検討”米メディア",
       "publisher": "NHKニュース",
       "publisherUrl": "",
-      "publishedAt": "2026-12-30T21:27+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99569",
+      "publishedAt": "2026-12-31T10:01+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99756",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "高市総理「『日本列島を、強く豊かに』政策転換進められた1年」 大晦日に2026年振り返りSNS投稿「衆院選の政権公約順調に実現しつつある」 - au Webポータル",
+      "publisher": "au Webポータル",
+      "publisherUrl": "https://article.auone.jp",
+      "publishedAt": "2026-12-31T01:50+00:00",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ldGhoNWktTWhVTEIyS0xtNUF4ZUxRSXZ2Y1B0dG1XRnBlUU5Lbm1yc1prOUh4b3RDNkpXNzB4RktEVndPYnNlQ2YyTFhXOE9oWjkzWXI2QzBsdkdUYzBPZU9FNXdEVHpSeUlNRWhR?oc=5",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
@@ -86,15 +95,6 @@
     },
     {
       "category": "news",
-      "title": "今こそ規制緩和が重要！片岡剛士氏が語るデフレ脱却後の成長戦略 - 選挙ドットコム",
-      "publisher": "選挙ドットコム",
-      "publisherUrl": "https://go2senkyo.com",
-      "publishedAt": "2026-12-26T04:04+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4Zm12ekhubU9Ib25iV25mczJ6cXpURzZkYnJTZlI2Vm9Md2RHNGRtUHdxWjVzcnRuUTVJWk9xamwteDB1VzlSRUhDSjgwQnZPYXQyeDBPOEZNNlBraGhkMWVRRQ?oc=5",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
       "title": "協会けんぽ 来年度の全国平均保険料率9.9％で据え置きへ",
       "publisher": "NHK政治",
       "publisherUrl": "",
@@ -140,6 +140,15 @@
     },
     {
       "category": "disaster",
+      "title": "新しい地図&日本財団、熊本地震支援PJ第3弾支援先を決定 香取慎吾は避難所生活の現実を目の当たりに - オリコンニュース",
+      "publisher": "オリコンニュース",
+      "publisherUrl": "https://www.oricon.co.jp",
+      "publishedAt": "2026-12-22T08:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jMmRBdXZWUXZrd29kZFRzMlo1TEJUOWczRGhleXZ6UkJBX2xCTzVhSFB0dFpuUzM4UGlPSk1DUU4zcFY3UWItc0w2RERjdzQ?oc=5",
+      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
+    },
+    {
+      "category": "disaster",
       "title": "プロが読み解く巨大地震の危険度 - www.abvmucet25.co.in",
       "publisher": "www.abvmucet25.co.in",
       "publisherUrl": "https://www.abvmucet25.co.in",
@@ -172,15 +181,6 @@
       "publisherUrl": "https://news.yahoo.co.jp",
       "publishedAt": "2026-10-27T07:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLVZDdXhJQjB2U081ZVJBOWFlN3ltYUdrSnplTHJpWlV1bm9nRmxoX2FGMU00NGhPTWhaYmtPN0JEOEREQmlrN1dRTXA3RFZSWE4xbGFjRWRiQ3FURmRnYWhsQW4yNW1HNS14MFlmR0NzUEtTWXM1eUpzZnBzQ0VrNDBaVXJlUkR3?oc=5",
-      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
-    },
-    {
-      "category": "disaster",
-      "title": "大地震の前触れ？ 北海道・三陸沖後発地震注意情報とは - 読売新聞",
-      "publisher": "読売新聞",
-      "publisherUrl": "https://www.yomiuri.co.jp",
-      "publishedAt": "2026-10-26T07:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IVHdlT0s4ajBzSFlyY2VvSGlKMmVJQjFGTHMxczJEVTdaaTJ3S0luUVgzMjBnc21kYWdNZ0pvYVhQVE1qcVdtR1pSb2hjMHNwc1Etc3hkVUVRV09jZVNwMWdB?oc=5",
       "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     }
   ],
