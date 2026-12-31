@@ -1,8 +1,17 @@
 {
-  "updatedAt": "2026-12-30T13:14+00:00",
+  "updatedAt": "2026-12-31T01:17+00:00",
   "timezone": "Asia/Tokyo",
   "sourceNote": "RSSの見出し・配信元・掲載日・リンクのみを表示。記事本文は転載していません。",
   "items": [
+    {
+      "category": "news",
+      "title": "新潟市 車3台関係する事故で4歳女児含む3人死亡",
+      "publisher": "NHKニュース",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-30T21:27+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99569",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
     {
       "category": "news",
       "title": "野党勢力が分散化 政権との向き合い方問われる通常国会に",
@@ -103,15 +112,6 @@
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
-      "category": "news",
-      "title": "来年度予算案決定 成長実現できるか実効性が焦点に",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-25T20:07+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97903",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
       "category": "disaster",
       "title": "北海道・三陸沖後発地震注意情報について - 仙台市公式ホームページ",
       "publisher": "仙台市公式ホームページ",
@@ -140,8 +140,8 @@
     },
     {
       "category": "disaster",
-      "title": "プロが読み解く巨大地震の危険度 - abvmucet25.co.in",
-      "publisher": "abvmucet25.co.in",
+      "title": "プロが読み解く巨大地震の危険度 - www.abvmucet25.co.in",
+      "publisher": "www.abvmucet25.co.in",
       "publisherUrl": "https://www.abvmucet25.co.in",
       "publishedAt": "2026-12-22T04:36+00:00",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9SV2libGg5LVl0OU05TnpoNzBSOHZKS1ZDOFM1ZFVhU1p4MkFlcnA1UFJwc2NIODJBOXlJSVk3eWNQWDg1bW9fSDFIY2FsWVFxMUwzdEdIR09xNzRRc3ppNUFwZ09GMUtjTVprQ3VoQVYtVUFKX0hDZk8wZw?oc=5",
