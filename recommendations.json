@@ -1,21 +1,30 @@
 {
-  "updatedAt": "2027-01-01T01:26+00:00",
+  "updatedAt": "2027-01-01T13:11+00:00",
   "timezone": "Asia/Tokyo",
   "sourceNote": "RSSの見出し・配信元・掲載日・リンクのみを表示。記事本文は転載していません。",
   "items": [
     {
       "category": "news",
-      "title": "能登半島地震3年 死者770人に 人口減少で生活再建課題",
+      "title": "トランプ政権 カナダ製自動車の追加関税を35％に引き上げへ",
       "publisher": "NHKニュース",
       "publisherUrl": "",
-      "publishedAt": "2026-12-31T20:25+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99720",
+      "publishedAt": "2027-01-01T11:17+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20270101de00135",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "【ことしの政局】高市首相 総裁選で再選焦点 野党は連携が課題",
+      "publisher": "NHKニュース",
+      "publisherUrl": "",
+      "publishedAt": "2027-01-01T10:37+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20270101de00048",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
       "category": "news",
       "title": "高市首相 年頭所感“責任ある積極財政元年”",
-      "publisher": "NHKニュース",
+      "publisher": "NHK政治",
       "publisherUrl": "",
       "publishedAt": "2026-12-31T15:03+00:00",
       "url": "https://news.web.nhk/newsweb/na/nd-20261231de99731",
@@ -23,11 +32,11 @@
     },
     {
       "category": "news",
-      "title": "高市総理「『日本列島を、強く豊かに』政策転換進められた1年」 大晦日に2026年振り返りSNS投稿「衆院選の政権公約順調に実現しつつある」 - ライブドアニュース",
-      "publisher": "ライブドアニュース",
-      "publisherUrl": "https://news.livedoor.com",
-      "publishedAt": "2026-12-31T01:47+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5RDdyVklaZWVKSlBOWWcxMGZMRElHY0tMdlplQTdmQ1d1OTF3cG42bmdTdmREa2JQOHlsaGQ2T2xyVmU5YnJSWkFxbk45SmtBd3ltRWlUdXFHQmNWOEVJ?oc=5",
+      "title": "高市総理「『日本列島を、強く豊かに』政策転換進められた1年」 大晦日に2026年振り返りSNS投稿「衆院選の政権公約順調に実現しつつある」 - au Webポータル",
+      "publisher": "au Webポータル",
+      "publisherUrl": "https://article.auone.jp",
+      "publishedAt": "2026-12-31T01:50+00:00",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ldGhoNWktTWhVTEIyS0xtNUF4ZUxRSXZ2Y1B0dG1XRnBlUU5Lbm1yc1prOUh4b3RDNkpXNzB4RktEVndPYnNlQ2YyTFhXOE9oWjkzWXI2QzBsdkdUYzBPZU9FNXdEVHpSeUlNRWhR?oc=5",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
@@ -100,15 +109,6 @@
       "publisherUrl": "",
       "publishedAt": "2026-12-27T11:46+00:00",
       "url": "https://news.web.nhk/newsweb/na/nd-20261227de98490",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "協会けんぽ 来年度の全国平均保険料率9.9％で据え置きへ",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-26T01:59+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261226de98022",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
