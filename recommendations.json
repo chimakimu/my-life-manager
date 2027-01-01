@@ -1,24 +1,33 @@
 {
-  "updatedAt": "2026-12-31T13:12+00:00",
+  "updatedAt": "2027-01-01T01:26+00:00",
   "timezone": "Asia/Tokyo",
   "sourceNote": "RSSの見出し・配信元・掲載日・リンクのみを表示。記事本文は転載していません。",
   "items": [
     {
       "category": "news",
-      "title": "“トランプ大統領がイランへの大規模攻撃再開検討”米メディア",
+      "title": "能登半島地震3年 死者770人に 人口減少で生活再建課題",
       "publisher": "NHKニュース",
       "publisherUrl": "",
-      "publishedAt": "2026-12-31T10:01+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99756",
+      "publishedAt": "2026-12-31T20:25+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99720",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
       "category": "news",
-      "title": "高市総理「『日本列島を、強く豊かに』政策転換進められた1年」 大晦日に2026年振り返りSNS投稿「衆院選の政権公約順調に実現しつつある」 - au Webポータル",
-      "publisher": "au Webポータル",
-      "publisherUrl": "https://article.auone.jp",
-      "publishedAt": "2026-12-31T01:50+00:00",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ldGhoNWktTWhVTEIyS0xtNUF4ZUxRSXZ2Y1B0dG1XRnBlUU5Lbm1yc1prOUh4b3RDNkpXNzB4RktEVndPYnNlQ2YyTFhXOE9oWjkzWXI2QzBsdkdUYzBPZU9FNXdEVHpSeUlNRWhR?oc=5",
+      "title": "高市首相 年頭所感“責任ある積極財政元年”",
+      "publisher": "NHKニュース",
+      "publisherUrl": "",
+      "publishedAt": "2026-12-31T15:03+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99731",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "高市総理「『日本列島を、強く豊かに』政策転換進められた1年」 大晦日に2026年振り返りSNS投稿「衆院選の政権公約順調に実現しつつある」 - ライブドアニュース",
+      "publisher": "ライブドアニュース",
+      "publisherUrl": "https://news.livedoor.com",
+      "publishedAt": "2026-12-31T01:47+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5RDdyVklaZWVKSlBOWWcxMGZMRElHY0tMdlplQTdmQ1d1OTF3cG42bmdTdmREa2JQOHlsaGQ2T2xyVmU5YnJSWkFxbk45SmtBd3ltRWlUdXFHQmNWOEVJ?oc=5",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
@@ -103,13 +112,13 @@
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
-      "category": "news",
-      "title": "来年度予算案 与党“年度内成立目指す”野党“内容精査を”",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-25T20:33+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+      "category": "disaster",
+      "title": "北海道・三陸沖後発地震注意情報について／朝日にいちばん近い街 - 根室市",
+      "publisher": "根室市",
+      "publisherUrl": "https://www.city.nemuro.hokkaido.jp",
+      "publishedAt": "2026-12-25T08:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZjA1bHVhV1BKc3V0T1NRSnozRHNUNjhtWEZDaVBuQUdWYXQ0bkdKRHFCZlRzaFQ1TXBhT1J0SHBZbXNzbmtzU1U4WmxsRFc2c2c4THkyUkthMng2aWRBb244aTEzYV9MVU1BcFdQZzRhQXBmTG9YSFdSVFJra3ZnRVBHdFQxVU1LUGNxeWo5SUlaZU9wUlVCNA?oc=5",
+      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     },
     {
       "category": "disaster",
@@ -131,20 +140,11 @@
     },
     {
       "category": "disaster",
-      "title": "北海道・三陸沖後発地震注意情報に関する情報まとめ（情報の表示地域：福島県福島市） - Yahoo!ニュース",
-      "publisher": "Yahoo!ニュース",
-      "publisherUrl": "https://news.yahoo.co.jp",
-      "publishedAt": "2026-12-24T21:37+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IV2g2dnQ0NjJ1NDVaVFd0MEhrbTZvRTltVU5DbWd3ekNhbEpKZXRqZ0JkUElHcHpHcmstYzlrMGh5Nm13SkVtZG1tSWd2MDJmSG5lMVBOb1E1QmRLWUE?oc=5",
-      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
-    },
-    {
-      "category": "disaster",
       "title": "新しい地図&日本財団、熊本地震支援PJ第3弾支援先を決定 香取慎吾は避難所生活の現実を目の当たりに - オリコンニュース",
       "publisher": "オリコンニュース",
       "publisherUrl": "https://www.oricon.co.jp",
       "publishedAt": "2026-12-22T08:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jMmRBdXZWUXZrd29kZFRzMlo1TEJUOWczRGhleXZ6UkJBX2xCTzVhSFB0dFpuUzM4UGlPSk1DUU4zcFY3UWItc0w2RERjdzQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Ma3BiT0lONGt4UEdVOTBsX0V5UXF5Q3o1VDItZHdqanVkV2FhVVIyU3NockNmTWMyMjN2ZU43R1NyT2hRNDZHazMzUE4zc2hUYTNJUjNR?oc=5",
       "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     },
     {
