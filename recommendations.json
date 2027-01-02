@@ -1,15 +1,33 @@
 {
-  "updatedAt": "2027-01-02T01:17+00:00",
+  "updatedAt": "2027-01-02T13:02+00:00",
   "timezone": "Asia/Tokyo",
   "sourceNote": "RSSの見出し・配信元・掲載日・リンクのみを表示。記事本文は転載していません。",
   "items": [
     {
       "category": "news",
-      "title": "“海底に20ｍ段差”能登半島地震や過去地震の活断層か 富山大",
+      "title": "イスラエル軍“イラン最大のウラン濃縮施設標的に大規模攻撃”",
       "publisher": "NHKニュース",
       "publisherUrl": "",
-      "publishedAt": "2027-01-01T20:53+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20270101de00180",
+      "publishedAt": "2027-01-02T11:45+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20270102de00538",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "【イラン情勢】日本経済への影響は？円安加速でさらに物価高も",
+      "publisher": "NHKニュース",
+      "publisherUrl": "",
+      "publishedAt": "2027-01-02T09:05+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20270102de00478",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
+      "category": "news",
+      "title": "公明 岡本代表 消費税減税めぐり“2年後に備え対策速やかに”",
+      "publisher": "NHK政治",
+      "publisherUrl": "",
+      "publishedAt": "2027-01-02T04:35+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20270102de00391",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
@@ -94,15 +112,6 @@
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
-      "category": "news",
-      "title": "宮崎県知事選挙 2026 出口調査の結果は",
-      "publisher": "NHK政治",
-      "publisherUrl": "",
-      "publishedAt": "2026-12-27T11:46+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98490",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
       "category": "disaster",
       "title": "北海道・三陸沖後発地震注意情報について／朝日にいちばん近い街 - 根室市",
       "publisher": "根室市",
@@ -155,15 +164,6 @@
       "publishedAt": "2026-12-19T08:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd05NaXVjdGp5ZUV5eXYta3p6Z2dSQlhabW90NTBlQVN2a2xmUG53Z1NVWGxDWjRfaV9wRl9HcWNtSm8wSGk0VmprMjhZcHZ2a0tNZzFCdHBqcURucU05U2gzTTh1My1tN1B0ZWVIeVRhYTM0TS01N3p4WHhESTRKbXlaYWd4VkR1?oc=5",
       "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
-    },
-    {
-      "category": "news",
-      "title": "【時系列でみる】アメリカ中間選挙、開票速報 民主、上下両院奪還へ 共和大敗、首席補佐官交代 - 毎日新聞",
-      "publisher": "毎日新聞",
-      "publisherUrl": "https://mainichi.jp",
-      "publishedAt": "2026-11-04T08:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yS25ianB2NXZ2WDA5TEtXRUlTeVJKS005SklvbzdZdU5JLWl0NXBjN3dsczF2Q3phWUFCOHZIWjNldEZ1cVB1WU1hNGtBN29FcF9hbXNTYl94MmtGQ3BYUkl4cVBTeENE?oc=5",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
       "category": "disaster",
