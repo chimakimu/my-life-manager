@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2027-01-01T13:11+00:00",
+  "updatedAt": "2027-01-02T01:17+00:00",
   "timezone": "Asia/Tokyo",
   "sourceNote": "RSSの見出し・配信元・掲載日・リンクのみを表示。記事本文は転載していません。",
   "items": [
     {
       "category": "news",
-      "title": "トランプ政権 カナダ製自動車の追加関税を35％に引き上げへ",
+      "title": "“海底に20ｍ段差”能登半島地震や過去地震の活断層か 富山大",
       "publisher": "NHKニュース",
       "publisherUrl": "",
-      "publishedAt": "2027-01-01T11:17+00:00",
-      "url": "https://news.web.nhk/newsweb/na/nd-20270101de00135",
+      "publishedAt": "2027-01-01T20:53+00:00",
+      "url": "https://news.web.nhk/newsweb/na/nd-20270101de00180",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
       "category": "news",
       "title": "【ことしの政局】高市首相 総裁選で再選焦点 野党は連携が課題",
-      "publisher": "NHKニュース",
+      "publisher": "NHK政治",
       "publisherUrl": "",
       "publishedAt": "2027-01-01T10:37+00:00",
       "url": "https://news.web.nhk/newsweb/na/nd-20270101de00048",
@@ -28,15 +28,6 @@
       "publisherUrl": "",
       "publishedAt": "2026-12-31T15:03+00:00",
       "url": "https://news.web.nhk/newsweb/na/nd-20261231de99731",
-      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
-    },
-    {
-      "category": "news",
-      "title": "高市総理「『日本列島を、強く豊かに』政策転換進められた1年」 大晦日に2026年振り返りSNS投稿「衆院選の政権公約順調に実現しつつある」 - au Webポータル",
-      "publisher": "au Webポータル",
-      "publisherUrl": "https://article.auone.jp",
-      "publishedAt": "2026-12-31T01:50+00:00",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ldGhoNWktTWhVTEIyS0xtNUF4ZUxRSXZ2Y1B0dG1XRnBlUU5Lbm1yc1prOUh4b3RDNkpXNzB4RktEVndPYnNlQ2YyTFhXOE9oWjkzWXI2QzBsdkdUYzBPZU9FNXdEVHpSeUlNRWhR?oc=5",
       "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
     },
     {
@@ -140,15 +131,6 @@
     },
     {
       "category": "disaster",
-      "title": "新しい地図&日本財団、熊本地震支援PJ第3弾支援先を決定 香取慎吾は避難所生活の現実を目の当たりに - オリコンニュース",
-      "publisher": "オリコンニュース",
-      "publisherUrl": "https://www.oricon.co.jp",
-      "publishedAt": "2026-12-22T08:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Ma3BiT0lONGt4UEdVOTBsX0V5UXF5Q3o1VDItZHdqanVkV2FhVVIyU3NockNmTWMyMjN2ZU43R1NyT2hRNDZHazMzUE4zc2hUYTNJUjNR?oc=5",
-      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
-    },
-    {
-      "category": "disaster",
       "title": "プロが読み解く巨大地震の危険度 - www.abvmucet25.co.in",
       "publisher": "www.abvmucet25.co.in",
       "publisherUrl": "https://www.abvmucet25.co.in",
@@ -175,12 +157,30 @@
       "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     },
     {
+      "category": "news",
+      "title": "【時系列でみる】アメリカ中間選挙、開票速報 民主、上下両院奪還へ 共和大敗、首席補佐官交代 - 毎日新聞",
+      "publisher": "毎日新聞",
+      "publisherUrl": "https://mainichi.jp",
+      "publishedAt": "2026-11-04T08:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yS25ianB2NXZ2WDA5TEtXRUlTeVJKS005SklvbzdZdU5JLWl0NXBjN3dsczF2Q3phWUFCOHZIWjNldEZ1cVB1WU1hNGtBN29FcF9hbXNTYl94MmtGQ3BYUkl4cVBTeENE?oc=5",
+      "reason": "国内の動きを把握するためのニュース候補。最新状況はリンク先で確認してね。"
+    },
+    {
       "category": "disaster",
       "title": "細野大臣 全国民に「緊急要請」その内容は？食料・水・トイレの備え #エキスパートトピ（矢野きくの） - エキスパート - Yahoo!ニュース",
       "publisher": "Yahoo!ニュース",
       "publisherUrl": "https://news.yahoo.co.jp",
       "publishedAt": "2026-10-27T07:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLVZDdXhJQjB2U081ZVJBOWFlN3ltYUdrSnplTHJpWlV1bm9nRmxoX2FGMU00NGhPTWhaYmtPN0JEOEREQmlrN1dRTXA3RFZSWE4xbGFjRWRiQ3FURmRnYWhsQW4yNW1HNS14MFlmR0NzUEtTWXM1eUpzZnBzQ0VrNDBaVXJlUkR3?oc=5",
+      "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
+    },
+    {
+      "category": "disaster",
+      "title": "大地震の前触れ？ 北海道・三陸沖後発地震注意情報とは - 読売新聞",
+      "publisher": "読売新聞",
+      "publisherUrl": "https://www.yomiuri.co.jp",
+      "publishedAt": "2026-10-26T07:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IVHdlT0s4ajBzSFlyY2VvSGlKMmVJQjFGTHMxczJEVTdaaTJ3S0luUVgzMjBnc21kYWdNZ0pvYVhQVE1qcVdtR1pSb2hjMHNwc1Etc3hkVUVRV09jZVNwMWdB?oc=5",
       "reason": "防災・災害に関する情報候補。避難判断は自治体・気象庁などの最新公式情報を優先してね。"
     }
   ],
